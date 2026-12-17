@@ -1,0 +1,11 @@
+# InsectSentinel Edge Station Dependencies (Raspberry Pi 5 / ARM64 & Linux/macOS)
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0
+numpy>=1.24.0
+Pillow>=9.5.0
+PyYAML>=6.0
+requests>=2.28.0
+opencv-python-headless>=4.7.0
+onnx>=1.14.0
+onnxruntime>=1.15.0

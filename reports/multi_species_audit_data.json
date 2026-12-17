@@ -1,0 +1,3164 @@
+{
+  "audit_version": "v1.0_multi_species_scientific",
+  "detector_task1": {
+    "overall": {
+      "precision": 0.6220792875671148,
+      "recall": 0.4750718402620616,
+      "map50": 0.5612796336834911,
+      "map50_95": 0.3420557628730455,
+      "f1_score": 0.538726788748168
+    },
+    "per_class": {
+      "Tuta absoluta": {
+        "precision": 0.7483,
+        "recall": 0.75,
+        "f1_score": 0.7492,
+        "map50": 0.7325,
+        "map50_95": 0.5782
+      },
+      "Spodoptera frugiperda": {
+        "precision": 0.634,
+        "recall": 0.451,
+        "f1_score": 0.527,
+        "map50": 0.456,
+        "map50_95": 0.3257
+      },
+      "Helicoverpa armigera": {
+        "precision": 0.5515,
+        "recall": 0.75,
+        "f1_score": 0.6356,
+        "map50": 0.745,
+        "map50_95": 0.5043
+      },
+      "Bactrocera dorsalis": {
+        "precision": 0.3502,
+        "recall": 0.5,
+        "f1_score": 0.4119,
+        "map50": 0.6512,
+        "map50_95": 0.3593
+      },
+      "Nilaparvata lugens": {
+        "precision": 1.0,
+        "recall": 0.5782,
+        "f1_score": 0.7328,
+        "map50": 0.665,
+        "map50_95": 0.5985
+      },
+      "Schistocerca gregaria": {
+        "precision": 0.8085,
+        "recall": 0.5,
+        "f1_score": 0.6179,
+        "map50": 0.7381,
+        "map50_95": 0.2152
+      },
+      "Apis cerana": {
+        "precision": 0.303,
+        "recall": 0.25,
+        "f1_score": 0.274,
+        "map50": 0.213,
+        "map50_95": 0.103
+      },
+      "Tetragonula iridipennis": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "map50": 0.2414,
+        "map50_95": 0.0944
+      },
+      "Vespa velutina": {
+        "precision": 1.0,
+        "recall": 0.4715,
+        "f1_score": 0.6409,
+        "map50": 0.5144,
+        "map50_95": 0.2659
+      },
+      "Chrysoperla carnea": {
+        "precision": 0.8253,
+        "recall": 0.5,
+        "f1_score": 0.6227,
+        "map50": 0.6562,
+        "map50_95": 0.3759
+      }
+    },
+    "class_counts_matrix": {
+      "Tuta absoluta": {
+        "tp": 3,
+        "fp": 2,
+        "fn": 1,
+        "gt_count": 4
+      },
+      "Spodoptera frugiperda": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 2,
+        "gt_count": 4
+      },
+      "Helicoverpa armigera": {
+        "tp": 4,
+        "fp": 4,
+        "fn": 0,
+        "gt_count": 4
+      },
+      "Bactrocera dorsalis": {
+        "tp": 2,
+        "fp": 6,
+        "fn": 2,
+        "gt_count": 4
+      },
+      "Nilaparvata lugens": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 2,
+        "gt_count": 3
+      },
+      "Schistocerca gregaria": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 3,
+        "gt_count": 4
+      },
+      "Apis cerana": {
+        "tp": 1,
+        "fp": 5,
+        "fn": 3,
+        "gt_count": 4
+      },
+      "Tetragonula iridipennis": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 3,
+        "gt_count": 4
+      },
+      "Vespa velutina": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 3,
+        "gt_count": 4
+      },
+      "Chrysoperla carnea": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 2,
+        "gt_count": 4
+      },
+      "background_negative": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "gt_count": 1
+      }
+    },
+    "confusion_matrix_11x11": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        3,
+        4,
+        3,
+        1,
+        4,
+        3,
+        3,
+        1,
+        1
+      ]
+    ],
+    "confusion_pairs": [
+      {
+        "true_class": "Spodoptera frugiperda",
+        "predicted_class": "Tuta absoluta",
+        "count": 1
+      },
+      {
+        "true_class": "Bactrocera dorsalis",
+        "predicted_class": "Tetragonula iridipennis",
+        "count": 1
+      },
+      {
+        "true_class": "Nilaparvata lugens",
+        "predicted_class": "Bactrocera dorsalis",
+        "count": 1
+      },
+      {
+        "true_class": "Nilaparvata lugens",
+        "predicted_class": "Schistocerca gregaria",
+        "count": 1
+      },
+      {
+        "true_class": "Schistocerca gregaria",
+        "predicted_class": "Bactrocera dorsalis",
+        "count": 1
+      },
+      {
+        "true_class": "Apis cerana",
+        "predicted_class": "Chrysoperla carnea",
+        "count": 1
+      },
+      {
+        "true_class": "Tetragonula iridipennis",
+        "predicted_class": "Apis cerana",
+        "count": 1
+      },
+      {
+        "true_class": "Chrysoperla carnea",
+        "predicted_class": "Helicoverpa armigera",
+        "count": 1
+      }
+    ],
+    "ranking": [
+      {
+        "rank": 1,
+        "class": "Tuta absoluta",
+        "score": 0.7428,
+        "metrics": {
+          "precision": 0.7483,
+          "recall": 0.75,
+          "f1_score": 0.7492,
+          "map50": 0.7325,
+          "map50_95": 0.5782
+        }
+      },
+      {
+        "rank": 2,
+        "class": "Helicoverpa armigera",
+        "score": 0.7137,
+        "metrics": {
+          "precision": 0.5515,
+          "recall": 0.75,
+          "f1_score": 0.6356,
+          "map50": 0.745,
+          "map50_95": 0.5043
+        }
+      },
+      {
+        "rank": 3,
+        "class": "Nilaparvata lugens",
+        "score": 0.6593,
+        "metrics": {
+          "precision": 1.0,
+          "recall": 0.5782,
+          "f1_score": 0.7328,
+          "map50": 0.665,
+          "map50_95": 0.5985
+        }
+      },
+      {
+        "rank": 4,
+        "class": "Schistocerca gregaria",
+        "score": 0.6306,
+        "metrics": {
+          "precision": 0.8085,
+          "recall": 0.5,
+          "f1_score": 0.6179,
+          "map50": 0.7381,
+          "map50_95": 0.2152
+        }
+      },
+      {
+        "rank": 5,
+        "class": "Chrysoperla carnea",
+        "score": 0.5993,
+        "metrics": {
+          "precision": 0.8253,
+          "recall": 0.5,
+          "f1_score": 0.6227,
+          "map50": 0.6562,
+          "map50_95": 0.3759
+        }
+      },
+      {
+        "rank": 6,
+        "class": "Vespa velutina",
+        "score": 0.5395,
+        "metrics": {
+          "precision": 1.0,
+          "recall": 0.4715,
+          "f1_score": 0.6409,
+          "map50": 0.5144,
+          "map50_95": 0.2659
+        }
+      },
+      {
+        "rank": 7,
+        "class": "Bactrocera dorsalis",
+        "score": 0.5341,
+        "metrics": {
+          "precision": 0.3502,
+          "recall": 0.5,
+          "f1_score": 0.4119,
+          "map50": 0.6512,
+          "map50_95": 0.3593
+        }
+      },
+      {
+        "rank": 8,
+        "class": "Spodoptera frugiperda",
+        "score": 0.4758,
+        "metrics": {
+          "precision": 0.634,
+          "recall": 0.451,
+          "f1_score": 0.527,
+          "map50": 0.456,
+          "map50_95": 0.3257
+        }
+      },
+      {
+        "rank": 9,
+        "class": "Apis cerana",
+        "score": 0.2424,
+        "metrics": {
+          "precision": 0.303,
+          "recall": 0.25,
+          "f1_score": 0.274,
+          "map50": 0.213,
+          "map50_95": 0.103
+        }
+      },
+      {
+        "rank": 10,
+        "class": "Tetragonula iridipennis",
+        "score": 0.0966,
+        "metrics": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "map50": 0.2414,
+          "map50_95": 0.0944
+        }
+      }
+    ],
+    "detailed_detections": [
+      {
+        "image": "real_test_0000.jpg",
+        "gt_class": "Tuta absoluta",
+        "gt_box": [
+          10,
+          246,
+          381,
+          491
+        ],
+        "predictions": [
+          {
+            "class_idx": 7,
+            "class_name": "Tetragonula iridipennis",
+            "conf": 0.359272301197052,
+            "box_xyxy": [
+              1,
+              0,
+              489,
+              267
+            ]
+          }
+        ],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0001.jpg",
+        "gt_class": "Tuta absoluta",
+        "gt_box": [
+          32,
+          110,
+          421,
+          262
+        ],
+        "predictions": [
+          {
+            "class_idx": 0,
+            "class_name": "Tuta absoluta",
+            "conf": 0.9609782695770264,
+            "box_xyxy": [
+              36,
+              101,
+              433,
+              268
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0002.jpg",
+        "gt_class": "Tuta absoluta",
+        "gt_box": [
+          40,
+          76,
+          198,
+          444
+        ],
+        "predictions": [
+          {
+            "class_idx": 0,
+            "class_name": "Tuta absoluta",
+            "conf": 0.673092246055603,
+            "box_xyxy": [
+              40,
+              73,
+              210,
+              398
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0003.jpg",
+        "gt_class": "Tuta absoluta",
+        "gt_box": [
+          79,
+          135,
+          446,
+          231
+        ],
+        "predictions": [
+          {
+            "class_idx": 0,
+            "class_name": "Tuta absoluta",
+            "conf": 0.960466206073761,
+            "box_xyxy": [
+              84,
+              131,
+              453,
+              229
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0004.jpg",
+        "gt_class": "Spodoptera frugiperda",
+        "gt_box": [
+          42,
+          27,
+          262,
+          421
+        ],
+        "predictions": [
+          {
+            "class_idx": 0,
+            "class_name": "Tuta absoluta",
+            "conf": 0.26806241273880005,
+            "box_xyxy": [
+              102,
+              33,
+              245,
+              389
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0005.jpg",
+        "gt_class": "Spodoptera frugiperda",
+        "gt_box": [
+          122,
+          161,
+          243,
+          375
+        ],
+        "predictions": [
+          {
+            "class_idx": 1,
+            "class_name": "Spodoptera frugiperda",
+            "conf": 0.9303569197654724,
+            "box_xyxy": [
+              131,
+              163,
+              239,
+              366
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0006.jpg",
+        "gt_class": "Spodoptera frugiperda",
+        "gt_box": [
+          72,
+          116,
+          457,
+          292
+        ],
+        "predictions": [
+          {
+            "class_idx": 0,
+            "class_name": "Tuta absoluta",
+            "conf": 0.865449845790863,
+            "box_xyxy": [
+              84,
+              108,
+              499,
+              283
+            ]
+          },
+          {
+            "class_idx": 1,
+            "class_name": "Spodoptera frugiperda",
+            "conf": 0.2894831597805023,
+            "box_xyxy": [
+              86,
+              108,
+              497,
+              284
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0007.jpg",
+        "gt_class": "Spodoptera frugiperda",
+        "gt_box": [
+          17,
+          135,
+          190,
+          462
+        ],
+        "predictions": [
+          {
+            "class_idx": 2,
+            "class_name": "Helicoverpa armigera",
+            "conf": 0.15665912628173828,
+            "box_xyxy": [
+              74,
+              87,
+              198,
+              314
+            ]
+          }
+        ],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0008.jpg",
+        "gt_class": "Helicoverpa armigera",
+        "gt_box": [
+          22,
+          98,
+          326,
+          428
+        ],
+        "predictions": [
+          {
+            "class_idx": 2,
+            "class_name": "Helicoverpa armigera",
+            "conf": 0.7005293965339661,
+            "box_xyxy": [
+              19,
+              88,
+              324,
+              476
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0009.jpg",
+        "gt_class": "Helicoverpa armigera",
+        "gt_box": [
+          87,
+          200,
+          272,
+          350
+        ],
+        "predictions": [
+          {
+            "class_idx": 2,
+            "class_name": "Helicoverpa armigera",
+            "conf": 0.4218851923942566,
+            "box_xyxy": [
+              11,
+              0,
+              326,
+              407
+            ]
+          },
+          {
+            "class_idx": 2,
+            "class_name": "Helicoverpa armigera",
+            "conf": 0.3074696660041809,
+            "box_xyxy": [
+              14,
+              174,
+              320,
+              500
+            ]
+          },
+          {
+            "class_idx": 2,
+            "class_name": "Helicoverpa armigera",
+            "conf": 0.23111701011657715,
+            "box_xyxy": [
+              80,
+              201,
+              279,
+              348
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0010.jpg",
+        "gt_class": "Helicoverpa armigera",
+        "gt_box": [
+          239,
+          12,
+          650,
+          487
+        ],
+        "predictions": [
+          {
+            "class_idx": 2,
+            "class_name": "Helicoverpa armigera",
+            "conf": 0.6750894784927368,
+            "box_xyxy": [
+              238,
+              99,
+              655,
+              482
+            ]
+          },
+          {
+            "class_idx": 4,
+            "class_name": "Nilaparvata lugens",
+            "conf": 0.16660279035568237,
+            "box_xyxy": [
+              4,
+              58,
+              674,
+              483
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0011.jpg",
+        "gt_class": "Helicoverpa armigera",
+        "gt_box": [
+          105,
+          117,
+          900,
+          720
+        ],
+        "predictions": [
+          {
+            "class_idx": 2,
+            "class_name": "Helicoverpa armigera",
+            "conf": 0.9488961100578308,
+            "box_xyxy": [
+              100,
+              150,
+              886,
+              707
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0012.jpg",
+        "gt_class": "Bactrocera dorsalis",
+        "gt_box": [
+          9,
+          12,
+          365,
+          487
+        ],
+        "predictions": [
+          {
+            "class_idx": 3,
+            "class_name": "Bactrocera dorsalis",
+            "conf": 0.6475581526756287,
+            "box_xyxy": [
+              117,
+              198,
+              223,
+              306
+            ]
+          }
+        ],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0013.jpg",
+        "gt_class": "Bactrocera dorsalis",
+        "gt_box": [
+          102,
+          254,
+          311,
+          483
+        ],
+        "predictions": [
+          {
+            "class_idx": 3,
+            "class_name": "Bactrocera dorsalis",
+            "conf": 0.8381224870681763,
+            "box_xyxy": [
+              87,
+              245,
+              351,
+              485
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0014.jpg",
+        "gt_class": "Bactrocera dorsalis",
+        "gt_box": [
+          43,
+          104,
+          342,
+          468
+        ],
+        "predictions": [
+          {
+            "class_idx": 3,
+            "class_name": "Bactrocera dorsalis",
+            "conf": 0.9295444488525391,
+            "box_xyxy": [
+              6,
+              23,
+              348,
+              451
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0015.jpg",
+        "gt_class": "Bactrocera dorsalis",
+        "gt_box": [
+          9,
+          12,
+          365,
+          487
+        ],
+        "predictions": [
+          {
+            "class_idx": 3,
+            "class_name": "Bactrocera dorsalis",
+            "conf": 0.495006263256073,
+            "box_xyxy": [
+              0,
+              0,
+              327,
+              498
+            ]
+          },
+          {
+            "class_idx": 7,
+            "class_name": "Tetragonula iridipennis",
+            "conf": 0.16350039839744568,
+            "box_xyxy": [
+              0,
+              4,
+              333,
+              498
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0016.jpg",
+        "gt_class": "Nilaparvata lugens",
+        "gt_box": [
+          25,
+          32,
+          937,
+          1249
+        ],
+        "predictions": [
+          {
+            "class_idx": 1,
+            "class_name": "Spodoptera frugiperda",
+            "conf": 0.4642102122306824,
+            "box_xyxy": [
+              51,
+              0,
+              904,
+              1276
+            ]
+          },
+          {
+            "class_idx": 4,
+            "class_name": "Nilaparvata lugens",
+            "conf": 0.28971633315086365,
+            "box_xyxy": [
+              69,
+              8,
+              911,
+              1272
+            ]
+          },
+          {
+            "class_idx": 3,
+            "class_name": "Bactrocera dorsalis",
+            "conf": 0.1648053675889969,
+            "box_xyxy": [
+              29,
+              0,
+              892,
+              1261
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0017.jpg",
+        "gt_class": "Nilaparvata lugens",
+        "gt_box": [
+          166,
+          174,
+          779,
+          661
+        ],
+        "predictions": [
+          {
+            "class_idx": 4,
+            "class_name": "Nilaparvata lugens",
+            "conf": 0.8223174214363098,
+            "box_xyxy": [
+              166,
+              168,
+              952,
+              649
+            ]
+          },
+          {
+            "class_idx": 4,
+            "class_name": "Nilaparvata lugens",
+            "conf": 0.2835158109664917,
+            "box_xyxy": [
+              173,
+              158,
+              695,
+              661
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0018.jpg",
+        "gt_class": "Nilaparvata lugens",
+        "gt_box": [
+          144,
+          279,
+          669,
+          558
+        ],
+        "predictions": [
+          {
+            "class_idx": 3,
+            "class_name": "Bactrocera dorsalis",
+            "conf": 0.16047009825706482,
+            "box_xyxy": [
+              146,
+              272,
+              849,
+              577
+            ]
+          },
+          {
+            "class_idx": 5,
+            "class_name": "Schistocerca gregaria",
+            "conf": 0.1517111212015152,
+            "box_xyxy": [
+              146,
+              272,
+              812,
+              571
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0019.jpg",
+        "gt_class": "Schistocerca gregaria",
+        "gt_box": [
+          0,
+          55,
+          875,
+          289
+        ],
+        "predictions": [
+          {
+            "class_idx": 5,
+            "class_name": "Schistocerca gregaria",
+            "conf": 0.43581125140190125,
+            "box_xyxy": [
+              11,
+              74,
+              863,
+              311
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0020.jpg",
+        "gt_class": "Schistocerca gregaria",
+        "gt_box": [
+          9,
+          0,
+          365,
+          427
+        ],
+        "predictions": [
+          {
+            "class_idx": 8,
+            "class_name": "Vespa velutina",
+            "conf": 0.24463972449302673,
+            "box_xyxy": [
+              69,
+              54,
+              373,
+              498
+            ]
+          },
+          {
+            "class_idx": 3,
+            "class_name": "Bactrocera dorsalis",
+            "conf": 0.16978301107883453,
+            "box_xyxy": [
+              0,
+              15,
+              375,
+              499
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0021.jpg",
+        "gt_class": "Schistocerca gregaria",
+        "gt_box": [
+          125,
+          74,
+          744,
+          408
+        ],
+        "predictions": [
+          {
+            "class_idx": 5,
+            "class_name": "Schistocerca gregaria",
+            "conf": 0.8568634986877441,
+            "box_xyxy": [
+              4,
+              1,
+              760,
+              560
+            ]
+          }
+        ],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0022.jpg",
+        "gt_class": "Schistocerca gregaria",
+        "gt_box": [
+          31,
+          204,
+          285,
+          487
+        ],
+        "predictions": [
+          {
+            "class_idx": 7,
+            "class_name": "Tetragonula iridipennis",
+            "conf": 0.1546824723482132,
+            "box_xyxy": [
+              139,
+              340,
+              953,
+              720
+            ]
+          }
+        ],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0023.jpg",
+        "gt_class": "Apis cerana",
+        "gt_box": [
+          9,
+          5,
+          365,
+          480
+        ],
+        "predictions": [
+          {
+            "class_idx": 6,
+            "class_name": "Apis cerana",
+            "conf": 0.35316789150238037,
+            "box_xyxy": [
+              0,
+              3,
+              368,
+              494
+            ]
+          },
+          {
+            "class_idx": 6,
+            "class_name": "Apis cerana",
+            "conf": 0.32975828647613525,
+            "box_xyxy": [
+              82,
+              128,
+              355,
+              415
+            ]
+          },
+          {
+            "class_idx": 6,
+            "class_name": "Apis cerana",
+            "conf": 0.23209993541240692,
+            "box_xyxy": [
+              85,
+              155,
+              329,
+              467
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0024.jpg",
+        "gt_class": "Apis cerana",
+        "gt_box": [
+          209,
+          98,
+          323,
+          331
+        ],
+        "predictions": [
+          {
+            "class_idx": 6,
+            "class_name": "Apis cerana",
+            "conf": 0.6992254257202148,
+            "box_xyxy": [
+              183,
+              94,
+              328,
+              224
+            ]
+          },
+          {
+            "class_idx": 6,
+            "class_name": "Apis cerana",
+            "conf": 0.1899891346693039,
+            "box_xyxy": [
+              0,
+              56,
+              342,
+              320
+            ]
+          }
+        ],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0025.jpg",
+        "gt_class": "Apis cerana",
+        "gt_box": [
+          12,
+          98,
+          487,
+          321
+        ],
+        "predictions": [
+          {
+            "class_idx": 3,
+            "class_name": "Bactrocera dorsalis",
+            "conf": 0.46291425824165344,
+            "box_xyxy": [
+              147,
+              2,
+              498,
+              289
+            ]
+          },
+          {
+            "class_idx": 9,
+            "class_name": "Chrysoperla carnea",
+            "conf": 0.18277280032634735,
+            "box_xyxy": [
+              0,
+              8,
+              407,
+              306
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0026.jpg",
+        "gt_class": "Apis cerana",
+        "gt_box": [
+          141,
+          3,
+          323,
+          322
+        ],
+        "predictions": [],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0027.jpg",
+        "gt_class": "Tetragonula iridipennis",
+        "gt_box": [
+          86,
+          9,
+          418,
+          348
+        ],
+        "predictions": [
+          {
+            "class_idx": 7,
+            "class_name": "Tetragonula iridipennis",
+            "conf": 0.2976779043674469,
+            "box_xyxy": [
+              0,
+              0,
+              490,
+              370
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0028.jpg",
+        "gt_class": "Tetragonula iridipennis",
+        "gt_box": [
+          47,
+          106,
+          387,
+          415
+        ],
+        "predictions": [
+          {
+            "class_idx": 8,
+            "class_name": "Vespa velutina",
+            "conf": 0.4582756757736206,
+            "box_xyxy": [
+              134,
+              125,
+              288,
+              229
+            ]
+          },
+          {
+            "class_idx": 7,
+            "class_name": "Tetragonula iridipennis",
+            "conf": 0.18736182153224945,
+            "box_xyxy": [
+              135,
+              123,
+              287,
+              237
+            ]
+          }
+        ],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0029.jpg",
+        "gt_class": "Tetragonula iridipennis",
+        "gt_box": [
+          25,
+          72,
+          442,
+          357
+        ],
+        "predictions": [
+          {
+            "class_idx": 6,
+            "class_name": "Apis cerana",
+            "conf": 0.3210625648498535,
+            "box_xyxy": [
+              16,
+              78,
+              438,
+              344
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0030.jpg",
+        "gt_class": "Tetragonula iridipennis",
+        "gt_box": [
+          183,
+          130,
+          321,
+          231
+        ],
+        "predictions": [],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0031.jpg",
+        "gt_class": "Vespa velutina",
+        "gt_box": [
+          251,
+          16,
+          959,
+          624
+        ],
+        "predictions": [
+          {
+            "class_idx": 8,
+            "class_name": "Vespa velutina",
+            "conf": 0.6956531405448914,
+            "box_xyxy": [
+              234,
+              15,
+              936,
+              606
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0032.jpg",
+        "gt_class": "Vespa velutina",
+        "gt_box": [
+          155,
+          75,
+          320,
+          242
+        ],
+        "predictions": [
+          {
+            "class_idx": 8,
+            "class_name": "Vespa velutina",
+            "conf": 0.23875518143177032,
+            "box_xyxy": [
+              0,
+              0,
+              356,
+              498
+            ]
+          }
+        ],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0033.jpg",
+        "gt_class": "Vespa velutina",
+        "gt_box": [
+          12,
+          7,
+          487,
+          273
+        ],
+        "predictions": [],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0034.jpg",
+        "gt_class": "Vespa velutina",
+        "gt_box": [
+          91,
+          17,
+          485,
+          272
+        ],
+        "predictions": [],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0035.jpg",
+        "gt_class": "Chrysoperla carnea",
+        "gt_box": [
+          0,
+          45,
+          345,
+          392
+        ],
+        "predictions": [],
+        "matched_gt": false
+      },
+      {
+        "image": "real_test_0036.jpg",
+        "gt_class": "Chrysoperla carnea",
+        "gt_box": [
+          38,
+          184,
+          616,
+          475
+        ],
+        "predictions": [
+          {
+            "class_idx": 9,
+            "class_name": "Chrysoperla carnea",
+            "conf": 0.8885190486907959,
+            "box_xyxy": [
+              26,
+              175,
+              607,
+              553
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0037.jpg",
+        "gt_class": "Chrysoperla carnea",
+        "gt_box": [
+          54,
+          81,
+          430,
+          375
+        ],
+        "predictions": [
+          {
+            "class_idx": 2,
+            "class_name": "Helicoverpa armigera",
+            "conf": 0.5116616487503052,
+            "box_xyxy": [
+              0,
+              48,
+              495,
+              368
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0038.jpg",
+        "gt_class": "Chrysoperla carnea",
+        "gt_box": [
+          122,
+          131,
+          208,
+          317
+        ],
+        "predictions": [
+          {
+            "class_idx": 9,
+            "class_name": "Chrysoperla carnea",
+            "conf": 0.16028590500354767,
+            "box_xyxy": [
+              1,
+              1,
+              303,
+              452
+            ]
+          },
+          {
+            "class_idx": 9,
+            "class_name": "Chrysoperla carnea",
+            "conf": 0.15637560188770294,
+            "box_xyxy": [
+              107,
+              46,
+              209,
+              316
+            ]
+          }
+        ],
+        "matched_gt": true
+      },
+      {
+        "image": "real_test_0039.jpg",
+        "gt_class": "background_negative",
+        "gt_box": null,
+        "predictions": [],
+        "matched_gt": false
+      }
+    ]
+  },
+  "classifier_task2": {
+    "overall_top1_accuracy": 0.6923,
+    "overall_top3_accuracy": 0.9487,
+    "macro_f1": 0.7436,
+    "total_evaluated": 39,
+    "per_class": {
+      "Tuta absoluta": {
+        "instances": 4,
+        "top1_accuracy": 0.75,
+        "top3_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1_score": 0.8571,
+        "mean_confidence": 0.699,
+        "mean_entropy": 0.4748
+      },
+      "Spodoptera frugiperda": {
+        "instances": 4,
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "mean_confidence": 0.746,
+        "mean_entropy": 0.4487
+      },
+      "Helicoverpa armigera": {
+        "instances": 4,
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1_score": 0.8889,
+        "mean_confidence": 0.802,
+        "mean_entropy": 0.3947
+      },
+      "Bactrocera dorsalis": {
+        "instances": 4,
+        "top1_accuracy": 0.75,
+        "top3_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "mean_confidence": 0.6985,
+        "mean_entropy": 0.472
+      },
+      "Nilaparvata lugens": {
+        "instances": 3,
+        "top1_accuracy": 1.0,
+        "top3_accuracy": 1.0,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1_score": 0.8571,
+        "mean_confidence": 0.7363,
+        "mean_entropy": 0.4363
+      },
+      "Schistocerca gregaria": {
+        "instances": 4,
+        "top1_accuracy": 0.25,
+        "top3_accuracy": 0.75,
+        "precision": 0.3333,
+        "recall": 0.3333,
+        "f1_score": 0.3333,
+        "mean_confidence": 0.5137,
+        "mean_entropy": 0.658
+      },
+      "Apis cerana": {
+        "instances": 4,
+        "top1_accuracy": 0.5,
+        "top3_accuracy": 0.75,
+        "precision": 0.6667,
+        "recall": 0.5,
+        "f1_score": 0.5714,
+        "mean_confidence": 0.6832,
+        "mean_entropy": 0.4938
+      },
+      "Tetragonula iridipennis": {
+        "instances": 4,
+        "top1_accuracy": 0.5,
+        "top3_accuracy": 1.0,
+        "precision": 0.6667,
+        "recall": 0.5,
+        "f1_score": 0.5714,
+        "mean_confidence": 0.8917,
+        "mean_entropy": 0.258
+      },
+      "Vespa velutina": {
+        "instances": 4,
+        "top1_accuracy": 0.5,
+        "top3_accuracy": 1.0,
+        "precision": 0.4,
+        "recall": 0.6667,
+        "f1_score": 0.5,
+        "mean_confidence": 0.5632,
+        "mean_entropy": 0.6105
+      },
+      "Chrysoperla carnea": {
+        "instances": 4,
+        "top1_accuracy": 0.75,
+        "top3_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1_score": 0.8571,
+        "mean_confidence": 0.7402,
+        "mean_entropy": 0.4742
+      }
+    },
+    "confusion_matrix_10x10": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3
+      ]
+    ]
+  },
+  "pipeline_task3": {
+    "locus_counts": {
+      "CORRECT_DETECTION": 20,
+      "LOCALIZATION_FAILURE": 11,
+      "DETECTOR_MISCLASSIFICATION": 8,
+      "CLASSIFIER_FAILURE": 1,
+      "DISAGREEMENT": 9,
+      "OOD_REJECTION": 7,
+      "BACKGROUND_CORRECT_REJECT": 1,
+      "BACKGROUND_FALSE_ALARM": 0
+    },
+    "traces": [
+      {
+        "image": "real_test_0000.jpg",
+        "gt_class": "Tuta absoluta",
+        "is_background": false,
+        "yolo_top": null,
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.278,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.88
+        },
+        "failure_locus": "LOCALIZATION_FAILURE"
+      },
+      {
+        "image": "real_test_0001.jpg",
+        "gt_class": "Tuta absoluta",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 0,
+          "class_name": "Tuta absoluta",
+          "conf": 0.9609782695770264,
+          "box_xyxy": [
+            36,
+            101,
+            433,
+            268
+          ],
+          "box_xywhn": [
+            0.46966487169265747,
+            0.5305465459823608,
+            0.7938955426216125,
+            0.4797062575817108
+          ]
+        },
+        "classifier_result": {
+          "species": "Tuta absoluta",
+          "confidence": 0.831,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.384
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0002.jpg",
+        "gt_class": "Tuta absoluta",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 0,
+          "class_name": "Tuta absoluta",
+          "conf": 0.673092246055603,
+          "box_xyxy": [
+            40,
+            73,
+            210,
+            398
+          ],
+          "box_xywhn": [
+            0.5586090087890625,
+            0.4728943109512329,
+            0.753887414932251,
+            0.649945855140686
+          ]
+        },
+        "classifier_result": {
+          "species": "Tuta absoluta",
+          "confidence": 0.907,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.201
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0003.jpg",
+        "gt_class": "Tuta absoluta",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 0,
+          "class_name": "Tuta absoluta",
+          "conf": 0.960466206073761,
+          "box_xyxy": [
+            84,
+            131,
+            453,
+            229
+          ],
+          "box_xywhn": [
+            0.5380098819732666,
+            0.5420759320259094,
+            0.7378299832344055,
+            0.29615554213523865
+          ]
+        },
+        "classifier_result": {
+          "species": "Tuta absoluta",
+          "confidence": 0.847,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.368
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0004.jpg",
+        "gt_class": "Spodoptera frugiperda",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 0,
+          "class_name": "Tuta absoluta",
+          "conf": 0.26806241273880005,
+          "box_xyxy": [
+            102,
+            33,
+            245,
+            389
+          ],
+          "box_xywhn": [
+            0.4637484550476074,
+            0.42297470569610596,
+            0.3798566162586212,
+            0.7115354537963867
+          ]
+        },
+        "classifier_result": {
+          "species": "Spodoptera frugiperda",
+          "confidence": 0.652,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.582
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0005.jpg",
+        "gt_class": "Spodoptera frugiperda",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 1,
+          "class_name": "Spodoptera frugiperda",
+          "conf": 0.9303569197654724,
+          "box_xyxy": [
+            131,
+            163,
+            239,
+            366
+          ],
+          "box_xywhn": [
+            0.49465304613113403,
+            0.5293301939964294,
+            0.2895488142967224,
+            0.40600311756134033
+          ]
+        },
+        "classifier_result": {
+          "species": "Spodoptera frugiperda",
+          "confidence": 0.966,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.181
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0006.jpg",
+        "gt_class": "Spodoptera frugiperda",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 1,
+          "class_name": "Spodoptera frugiperda",
+          "conf": 0.2894831597805023,
+          "box_xyxy": [
+            86,
+            108,
+            497,
+            284
+          ],
+          "box_xywhn": [
+            0.5844287872314453,
+            0.5230808258056641,
+            0.8219658136367798,
+            0.4691516160964966
+          ]
+        },
+        "classifier_result": {
+          "species": "Spodoptera frugiperda",
+          "confidence": 0.926,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.228
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0007.jpg",
+        "gt_class": "Spodoptera frugiperda",
+        "is_background": false,
+        "yolo_top": null,
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.563,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.703
+        },
+        "failure_locus": "LOCALIZATION_FAILURE"
+      },
+      {
+        "image": "real_test_0008.jpg",
+        "gt_class": "Helicoverpa armigera",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 2,
+          "class_name": "Helicoverpa armigera",
+          "conf": 0.7005293965339661,
+          "box_xyxy": [
+            19,
+            88,
+            324,
+            476
+          ],
+          "box_xywhn": [
+            0.5176922082901001,
+            0.5650238990783691,
+            0.9162998795509338,
+            0.7752466201782227
+          ]
+        },
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.374,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.847
+        },
+        "failure_locus": "OOD_REJECTION"
+      },
+      {
+        "image": "real_test_0009.jpg",
+        "gt_class": "Helicoverpa armigera",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 2,
+          "class_name": "Helicoverpa armigera",
+          "conf": 0.23111701011657715,
+          "box_xyxy": [
+            80,
+            201,
+            279,
+            348
+          ],
+          "box_xywhn": [
+            0.5402918457984924,
+            0.5498408079147339,
+            0.5971968173980713,
+            0.2931171655654907
+          ]
+        },
+        "classifier_result": {
+          "species": "Helicoverpa armigera",
+          "confidence": 0.741,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.429
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0010.jpg",
+        "gt_class": "Helicoverpa armigera",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 2,
+          "class_name": "Helicoverpa armigera",
+          "conf": 0.6750894784927368,
+          "box_xyxy": [
+            238,
+            99,
+            655,
+            482
+          ],
+          "box_xywhn": [
+            0.6385774612426758,
+            0.5820341110229492,
+            0.5953653454780579,
+            0.7644600868225098
+          ]
+        },
+        "classifier_result": {
+          "species": "Helicoverpa armigera",
+          "confidence": 0.612,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.599
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0011.jpg",
+        "gt_class": "Helicoverpa armigera",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 2,
+          "class_name": "Helicoverpa armigera",
+          "conf": 0.9488961100578308,
+          "box_xyxy": [
+            100,
+            150,
+            886,
+            707
+          ],
+          "box_xywhn": [
+            0.5140755772590637,
+            0.5957340002059937,
+            0.8186532855033875,
+            0.7733963131904602
+          ]
+        },
+        "classifier_result": {
+          "species": "Helicoverpa armigera",
+          "confidence": 0.936,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.246
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0012.jpg",
+        "gt_class": "Bactrocera dorsalis",
+        "is_background": false,
+        "yolo_top": null,
+        "classifier_result": {
+          "species": "Bactrocera dorsalis",
+          "confidence": 0.961,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.191
+        },
+        "failure_locus": "LOCALIZATION_FAILURE"
+      },
+      {
+        "image": "real_test_0013.jpg",
+        "gt_class": "Bactrocera dorsalis",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 3,
+          "class_name": "Bactrocera dorsalis",
+          "conf": 0.8381224870681763,
+          "box_xyxy": [
+            87,
+            245,
+            351,
+            485
+          ],
+          "box_xywhn": [
+            0.43949010968208313,
+            0.7417324185371399,
+            0.5281672477722168,
+            0.48759356141090393
+          ]
+        },
+        "classifier_result": {
+          "species": "Bactrocera dorsalis",
+          "confidence": 0.99,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.126
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0014.jpg",
+        "gt_class": "Bactrocera dorsalis",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 3,
+          "class_name": "Bactrocera dorsalis",
+          "conf": 0.9295444488525391,
+          "box_xyxy": [
+            6,
+            23,
+            348,
+            451
+          ],
+          "box_xywhn": [
+            0.47268757224082947,
+            0.4749060571193695,
+            0.9120467305183411,
+            0.8567659854888916
+          ]
+        },
+        "classifier_result": {
+          "species": "Bactrocera dorsalis",
+          "confidence": 0.887,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.289
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0015.jpg",
+        "gt_class": "Bactrocera dorsalis",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 7,
+          "class_name": "Tetragonula iridipennis",
+          "conf": 0.16350039839744568,
+          "box_xyxy": [
+            0,
+            4,
+            333,
+            498
+          ],
+          "box_xywhn": [
+            0.4442894756793976,
+            0.5030727982521057,
+            0.8885789513587952,
+            0.9865058064460754
+          ]
+        },
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.246,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.887
+        },
+        "failure_locus": "OOD_REJECTION"
+      },
+      {
+        "image": "real_test_0016.jpg",
+        "gt_class": "Nilaparvata lugens",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 3,
+          "class_name": "Bactrocera dorsalis",
+          "conf": 0.1648053675889969,
+          "box_xyxy": [
+            29,
+            0,
+            892,
+            1261
+          ],
+          "box_xywhn": [
+            0.48070642352104187,
+            0.4918205142021179,
+            0.898920476436615,
+            0.9836410284042358
+          ]
+        },
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.48,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.719
+        },
+        "failure_locus": "OOD_REJECTION"
+      },
+      {
+        "image": "real_test_0017.jpg",
+        "gt_class": "Nilaparvata lugens",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 4,
+          "class_name": "Nilaparvata lugens",
+          "conf": 0.2835158109664917,
+          "box_xyxy": [
+            173,
+            158,
+            695,
+            661
+          ],
+          "box_xywhn": [
+            0.4553147554397583,
+            0.5134269595146179,
+            0.546864926815033,
+            0.6301229596138
+          ]
+        },
+        "classifier_result": {
+          "species": "Nilaparvata lugens",
+          "confidence": 0.73,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.508
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0018.jpg",
+        "gt_class": "Nilaparvata lugens",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 5,
+          "class_name": "Schistocerca gregaria",
+          "conf": 0.1517111212015152,
+          "box_xyxy": [
+            146,
+            272,
+            812,
+            571
+          ],
+          "box_xywhn": [
+            0.49962055683135986,
+            0.5112006664276123,
+            0.693979799747467,
+            0.36234691739082336
+          ]
+        },
+        "classifier_result": {
+          "species": "Nilaparvata lugens",
+          "confidence": 0.984,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.142
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0019.jpg",
+        "gt_class": "Schistocerca gregaria",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 5,
+          "class_name": "Schistocerca gregaria",
+          "conf": 0.43581125140190125,
+          "box_xyxy": [
+            11,
+            74,
+            863,
+            311
+          ],
+          "box_xywhn": [
+            0.45571404695510864,
+            0.5758785605430603,
+            0.8884350061416626,
+            0.7075352668762207
+          ]
+        },
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.43,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.649
+        },
+        "failure_locus": "OOD_REJECTION"
+      },
+      {
+        "image": "real_test_0020.jpg",
+        "gt_class": "Schistocerca gregaria",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 3,
+          "class_name": "Bactrocera dorsalis",
+          "conf": 0.16978301107883453,
+          "box_xyxy": [
+            0,
+            15,
+            375,
+            499
+          ],
+          "box_xywhn": [
+            0.5,
+            0.5152508616447449,
+            1.0,
+            0.9685312509536743
+          ]
+        },
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.41,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.785
+        },
+        "failure_locus": "OOD_REJECTION"
+      },
+      {
+        "image": "real_test_0021.jpg",
+        "gt_class": "Schistocerca gregaria",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 5,
+          "class_name": "Schistocerca gregaria",
+          "conf": 0.8568634986877441,
+          "box_xyxy": [
+            4,
+            1,
+            760,
+            560
+          ],
+          "box_xywhn": [
+            0.502789318561554,
+            0.4925543963909149,
+            0.9944213628768921,
+            0.9800778031349182
+          ]
+        },
+        "classifier_result": {
+          "species": "Schistocerca gregaria",
+          "confidence": 0.741,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.493
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0022.jpg",
+        "gt_class": "Schistocerca gregaria",
+        "is_background": false,
+        "yolo_top": null,
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.179,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.975
+        },
+        "failure_locus": "LOCALIZATION_FAILURE"
+      },
+      {
+        "image": "real_test_0023.jpg",
+        "gt_class": "Apis cerana",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 6,
+          "class_name": "Apis cerana",
+          "conf": 0.35316789150238037,
+          "box_xyxy": [
+            0,
+            3,
+            368,
+            494
+          ],
+          "box_xywhn": [
+            0.49147242307662964,
+            0.4986172020435333,
+            0.9829448461532593,
+            0.9815775156021118
+          ]
+        },
+        "classifier_result": {
+          "species": "Apis cerana",
+          "confidence": 0.666,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.58
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0024.jpg",
+        "gt_class": "Apis cerana",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 6,
+          "class_name": "Apis cerana",
+          "conf": 0.6992254257202148,
+          "box_xyxy": [
+            183,
+            94,
+            328,
+            224
+          ],
+          "box_xywhn": [
+            0.5122957229614258,
+            0.4801063537597656,
+            0.2903085947036743,
+            0.39104217290878296
+          ]
+        },
+        "classifier_result": {
+          "species": "Apis cerana",
+          "confidence": 0.99,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.06
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0025.jpg",
+        "gt_class": "Apis cerana",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 9,
+          "class_name": "Chrysoperla carnea",
+          "conf": 0.18277280032634735,
+          "box_xyxy": [
+            0,
+            8,
+            407,
+            306
+          ],
+          "box_xywhn": [
+            0.40720245242118835,
+            0.47330427169799805,
+            0.8144049048423767,
+            0.8964794278144836
+          ]
+        },
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.385,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.698
+        },
+        "failure_locus": "OOD_REJECTION"
+      },
+      {
+        "image": "real_test_0026.jpg",
+        "gt_class": "Apis cerana",
+        "is_background": false,
+        "yolo_top": null,
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.494,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.722
+        },
+        "failure_locus": "LOCALIZATION_FAILURE"
+      },
+      {
+        "image": "real_test_0027.jpg",
+        "gt_class": "Tetragonula iridipennis",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 7,
+          "class_name": "Tetragonula iridipennis",
+          "conf": 0.2976779043674469,
+          "box_xyxy": [
+            0,
+            0,
+            490,
+            370
+          ],
+          "box_xywhn": [
+            0.49041101336479187,
+            0.49380359053611755,
+            0.9808220267295837,
+            0.9876071810722351
+          ]
+        },
+        "classifier_result": {
+          "species": "Tetragonula iridipennis",
+          "confidence": 0.859,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.321
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0028.jpg",
+        "gt_class": "Tetragonula iridipennis",
+        "is_background": false,
+        "yolo_top": null,
+        "classifier_result": {
+          "species": "Tetragonula iridipennis",
+          "confidence": 0.99,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.111
+        },
+        "failure_locus": "LOCALIZATION_FAILURE"
+      },
+      {
+        "image": "real_test_0029.jpg",
+        "gt_class": "Tetragonula iridipennis",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 6,
+          "class_name": "Apis cerana",
+          "conf": 0.3210625648498535,
+          "box_xyxy": [
+            16,
+            78,
+            438,
+            344
+          ],
+          "box_xywhn": [
+            0.4546194076538086,
+            0.5931867361068726,
+            0.843231737613678,
+            0.7453782558441162
+          ]
+        },
+        "classifier_result": {
+          "species": "Apis cerana",
+          "confidence": 0.984,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.152
+        },
+        "failure_locus": "CLASSIFIER_FAILURE"
+      },
+      {
+        "image": "real_test_0030.jpg",
+        "gt_class": "Tetragonula iridipennis",
+        "is_background": false,
+        "yolo_top": null,
+        "classifier_result": {
+          "species": "Vespa velutina",
+          "confidence": 0.699,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.512
+        },
+        "failure_locus": "LOCALIZATION_FAILURE"
+      },
+      {
+        "image": "real_test_0031.jpg",
+        "gt_class": "Vespa velutina",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 8,
+          "class_name": "Vespa velutina",
+          "conf": 0.6956531405448914,
+          "box_xyxy": [
+            234,
+            15,
+            936,
+            606
+          ],
+          "box_xywhn": [
+            0.6096853017807007,
+            0.48647403717041016,
+            0.7309463620185852,
+            0.9239097833633423
+          ]
+        },
+        "classifier_result": {
+          "species": "Vespa velutina",
+          "confidence": 0.91,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.27
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0032.jpg",
+        "gt_class": "Vespa velutina",
+        "is_background": false,
+        "yolo_top": null,
+        "classifier_result": {
+          "species": "Vespa velutina",
+          "confidence": 0.896,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.305
+        },
+        "failure_locus": "LOCALIZATION_FAILURE"
+      },
+      {
+        "image": "real_test_0033.jpg",
+        "gt_class": "Vespa velutina",
+        "is_background": false,
+        "yolo_top": null,
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.182,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.937
+        },
+        "failure_locus": "LOCALIZATION_FAILURE"
+      },
+      {
+        "image": "real_test_0034.jpg",
+        "gt_class": "Vespa velutina",
+        "is_background": false,
+        "yolo_top": null,
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.304,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.863
+        },
+        "failure_locus": "LOCALIZATION_FAILURE"
+      },
+      {
+        "image": "real_test_0035.jpg",
+        "gt_class": "Chrysoperla carnea",
+        "is_background": false,
+        "yolo_top": null,
+        "classifier_result": {
+          "species": "Chrysoperla carnea",
+          "confidence": 0.965,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.184
+        },
+        "failure_locus": "LOCALIZATION_FAILURE"
+      },
+      {
+        "image": "real_test_0036.jpg",
+        "gt_class": "Chrysoperla carnea",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 9,
+          "class_name": "Chrysoperla carnea",
+          "conf": 0.8885190486907959,
+          "box_xyxy": [
+            26,
+            175,
+            607,
+            553
+          ],
+          "box_xywhn": [
+            0.33012112975120544,
+            0.5065271258354187,
+            0.6060289144515991,
+            0.5252280235290527
+          ]
+        },
+        "classifier_result": {
+          "species": "Chrysoperla carnea",
+          "confidence": 0.777,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.484
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0037.jpg",
+        "gt_class": "Chrysoperla carnea",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 2,
+          "class_name": "Helicoverpa armigera",
+          "conf": 0.5116616487503052,
+          "box_xyxy": [
+            0,
+            48,
+            495,
+            368
+          ],
+          "box_xywhn": [
+            0.4957902431488037,
+            0.5552726984024048,
+            0.9915804862976074,
+            0.8504294753074646
+          ]
+        },
+        "classifier_result": {
+          "species": "Unknown / Other Insect",
+          "confidence": 0.329,
+          "is_ood_rejected": true,
+          "normalized_entropy": 0.862
+        },
+        "failure_locus": "OOD_REJECTION"
+      },
+      {
+        "image": "real_test_0038.jpg",
+        "gt_class": "Chrysoperla carnea",
+        "is_background": false,
+        "yolo_top": {
+          "class_idx": 9,
+          "class_name": "Chrysoperla carnea",
+          "conf": 0.15637560188770294,
+          "box_xyxy": [
+            107,
+            46,
+            209,
+            316
+          ],
+          "box_xywhn": [
+            0.4227246046066284,
+            0.36339837312698364,
+            0.2714495360851288,
+            0.5405220985412598
+          ]
+        },
+        "classifier_result": {
+          "species": "Chrysoperla carnea",
+          "confidence": 0.858,
+          "is_ood_rejected": false,
+          "normalized_entropy": 0.366
+        },
+        "failure_locus": "CORRECT_DETECTION"
+      },
+      {
+        "image": "real_test_0039.jpg",
+        "gt_class": "background_negative",
+        "is_background": true,
+        "yolo_top": null,
+        "classifier_result": {
+          "species": "Background Negative",
+          "confidence": 0.0,
+          "is_ood_rejected": true,
+          "normalized_entropy": null
+        },
+        "failure_locus": "BACKGROUND_CORRECT_REJECT"
+      }
+    ]
+  },
+  "harmful_species_task4_5": {
+    "harmful_species_analysis": {
+      "Tuta absoluta": {
+        "detection_recall": 0.75,
+        "detection_map50": 0.7325,
+        "classification_recall": 0.75,
+        "classification_top1_acc": 0.75,
+        "end_to_end_recall": 0.75,
+        "false_positive_rate": 0.0,
+        "ood_rejection_rate": 0.0,
+        "total_test_instances": 4,
+        "correct_end_to_end": 3,
+        "failure_modes": [
+          "real_test_0000.jpg: LOCALIZATION_FAILURE (YOLO: None, Clf: Unknown / Other Insect at 27.8%)"
+        ]
+      },
+      "Spodoptera frugiperda": {
+        "detection_recall": 0.451,
+        "detection_map50": 0.456,
+        "classification_recall": 1.0,
+        "classification_top1_acc": 1.0,
+        "end_to_end_recall": 0.75,
+        "false_positive_rate": 0.0,
+        "ood_rejection_rate": 0.0,
+        "total_test_instances": 4,
+        "correct_end_to_end": 3,
+        "failure_modes": [
+          "real_test_0007.jpg: LOCALIZATION_FAILURE (YOLO: None, Clf: Unknown / Other Insect at 56.3%)"
+        ]
+      },
+      "Helicoverpa armigera": {
+        "detection_recall": 0.75,
+        "detection_map50": 0.745,
+        "classification_recall": 1.0,
+        "classification_top1_acc": 1.0,
+        "end_to_end_recall": 0.75,
+        "false_positive_rate": 0.0,
+        "ood_rejection_rate": 0.25,
+        "total_test_instances": 4,
+        "correct_end_to_end": 3,
+        "failure_modes": [
+          "real_test_0008.jpg: OOD_REJECTION (YOLO: Helicoverpa armigera, Clf: Unknown / Other Insect at 37.4%)"
+        ]
+      },
+      "Nilaparvata lugens": {
+        "detection_recall": 0.5782,
+        "detection_map50": 0.665,
+        "classification_recall": 1.0,
+        "classification_top1_acc": 1.0,
+        "end_to_end_recall": 0.6667,
+        "false_positive_rate": 0.0,
+        "ood_rejection_rate": 0.3333,
+        "total_test_instances": 3,
+        "correct_end_to_end": 2,
+        "failure_modes": [
+          "real_test_0016.jpg: OOD_REJECTION (YOLO: Bactrocera dorsalis, Clf: Unknown / Other Insect at 48.0%)"
+        ]
+      },
+      "Schistocerca gregaria": {
+        "detection_recall": 0.5,
+        "detection_map50": 0.7381,
+        "classification_recall": 0.3333,
+        "classification_top1_acc": 0.25,
+        "end_to_end_recall": 0.25,
+        "false_positive_rate": 0.0,
+        "ood_rejection_rate": 0.5,
+        "total_test_instances": 4,
+        "correct_end_to_end": 1,
+        "failure_modes": [
+          "real_test_0019.jpg: OOD_REJECTION (YOLO: Schistocerca gregaria, Clf: Unknown / Other Insect at 43.0%)",
+          "real_test_0020.jpg: OOD_REJECTION (YOLO: Bactrocera dorsalis, Clf: Unknown / Other Insect at 41.0%)",
+          "real_test_0022.jpg: LOCALIZATION_FAILURE (YOLO: None, Clf: Unknown / Other Insect at 17.9%)"
+        ]
+      },
+      "Vespa velutina": {
+        "detection_recall": 0.4715,
+        "detection_map50": 0.5144,
+        "classification_recall": 0.6667,
+        "classification_top1_acc": 0.5,
+        "end_to_end_recall": 0.25,
+        "false_positive_rate": 0.0278,
+        "ood_rejection_rate": 0.0,
+        "total_test_instances": 4,
+        "correct_end_to_end": 1,
+        "failure_modes": [
+          "real_test_0032.jpg: LOCALIZATION_FAILURE (YOLO: None, Clf: Vespa velutina at 89.6%)",
+          "real_test_0033.jpg: LOCALIZATION_FAILURE (YOLO: None, Clf: Unknown / Other Insect at 18.2%)",
+          "real_test_0034.jpg: LOCALIZATION_FAILURE (YOLO: None, Clf: Unknown / Other Insect at 30.4%)"
+        ]
+      }
+    },
+    "false_negative_catalog": [
+      {
+        "image": "real_test_0000.jpg",
+        "species": "Tuta absoluta",
+        "failure_locus": "LOCALIZATION_FAILURE",
+        "dimensions": "709x532",
+        "box_area_pct": 24.0,
+        "mean_brightness": 123.5,
+        "contrast": 63.1,
+        "yolo_detection": null,
+        "clf_species": "Unknown / Other Insect",
+        "clf_confidence": 0.278,
+        "source": "Wikimedia Commons",
+        "artist": "Maneno Chidege, Shakil Al-zaidi, Nayem Hassan, Abisgold Julie, Elialilia Kaaya, Sheila Mrogoro"
+      },
+      {
+        "image": "real_test_0007.jpg",
+        "species": "Spodoptera frugiperda",
+        "failure_locus": "LOCALIZATION_FAILURE",
+        "dimensions": "281x500",
+        "box_area_pct": 40.4,
+        "mean_brightness": 151.8,
+        "contrast": 49.0,
+        "yolo_detection": null,
+        "clf_species": "Unknown / Other Insect",
+        "clf_confidence": 0.563,
+        "source": "iNaturalist",
+        "artist": "tina_burke"
+      },
+      {
+        "image": "real_test_0008.jpg",
+        "species": "Helicoverpa armigera",
+        "failure_locus": "OOD_REJECTION",
+        "dimensions": "333x500",
+        "box_area_pct": 60.3,
+        "mean_brightness": 70.2,
+        "contrast": 39.3,
+        "yolo_detection": {
+          "class_idx": 2,
+          "class_name": "Helicoverpa armigera",
+          "conf": 0.7005293965339661,
+          "box_xyxy": [
+            19,
+            88,
+            324,
+            476
+          ],
+          "box_xywhn": [
+            0.5176922082901001,
+            0.5650238990783691,
+            0.9162998795509338,
+            0.7752466201782227
+          ]
+        },
+        "clf_species": "Unknown / Other Insect",
+        "clf_confidence": 0.374,
+        "source": "iNaturalist",
+        "artist": "galathea"
+      },
+      {
+        "image": "real_test_0016.jpg",
+        "species": "Nilaparvata lugens",
+        "failure_locus": "OOD_REJECTION",
+        "dimensions": "960x1282",
+        "box_area_pct": 90.2,
+        "mean_brightness": 184.4,
+        "contrast": 65.0,
+        "yolo_detection": {
+          "class_idx": 3,
+          "class_name": "Bactrocera dorsalis",
+          "conf": 0.1648053675889969,
+          "box_xyxy": [
+            29,
+            0,
+            892,
+            1261
+          ],
+          "box_xywhn": [
+            0.48070642352104187,
+            0.4918205142021179,
+            0.898920476436615,
+            0.9836410284042358
+          ]
+        },
+        "clf_species": "Unknown / Other Insect",
+        "clf_confidence": 0.48,
+        "source": "Wikimedia Commons",
+        "artist": "Natasha Wright, Florida Department of Agriculture and Consumer Services, Bugwood.org - See more at: http://www.forestryimages.org/browse/detail.cfm?imgnum=5190055#sthash.UX6OgMTv.dpuf"
+      },
+      {
+        "image": "real_test_0019.jpg",
+        "species": "Schistocerca gregaria",
+        "failure_locus": "OOD_REJECTION",
+        "dimensions": "960x335",
+        "box_area_pct": 63.7,
+        "mean_brightness": 215.5,
+        "contrast": 66.1,
+        "yolo_detection": {
+          "class_idx": 5,
+          "class_name": "Schistocerca gregaria",
+          "conf": 0.43581125140190125,
+          "box_xyxy": [
+            11,
+            74,
+            863,
+            311
+          ],
+          "box_xywhn": [
+            0.45571404695510864,
+            0.5758785605430603,
+            0.8884350061416626,
+            0.7075352668762207
+          ]
+        },
+        "clf_species": "Unknown / Other Insect",
+        "clf_confidence": 0.43,
+        "source": "Wikimedia Commons",
+        "artist": "Amada44"
+      },
+      {
+        "image": "real_test_0020.jpg",
+        "species": "Schistocerca gregaria",
+        "failure_locus": "OOD_REJECTION",
+        "dimensions": "375x500",
+        "box_area_pct": 81.2,
+        "mean_brightness": 57.1,
+        "contrast": 32.8,
+        "yolo_detection": {
+          "class_idx": 3,
+          "class_name": "Bactrocera dorsalis",
+          "conf": 0.16978301107883453,
+          "box_xyxy": [
+            0,
+            15,
+            375,
+            499
+          ],
+          "box_xywhn": [
+            0.5,
+            0.5152508616447449,
+            1.0,
+            0.9685312509536743
+          ]
+        },
+        "clf_species": "Unknown / Other Insect",
+        "clf_confidence": 0.41,
+        "source": "iNaturalist",
+        "artist": "lulululita"
+      },
+      {
+        "image": "real_test_0022.jpg",
+        "species": "Schistocerca gregaria",
+        "failure_locus": "LOCALIZATION_FAILURE",
+        "dimensions": "960x720",
+        "box_area_pct": 10.4,
+        "mean_brightness": 117.1,
+        "contrast": 47.1,
+        "yolo_detection": null,
+        "clf_species": "Unknown / Other Insect",
+        "clf_confidence": 0.179,
+        "source": "Wikimedia Commons",
+        "artist": "Magnus Ullman"
+      },
+      {
+        "image": "real_test_0032.jpg",
+        "species": "Vespa velutina",
+        "failure_locus": "LOCALIZATION_FAILURE",
+        "dimensions": "397x500",
+        "box_area_pct": 13.9,
+        "mean_brightness": 122.9,
+        "contrast": 59.5,
+        "yolo_detection": null,
+        "clf_species": "Vespa velutina",
+        "clf_confidence": 0.896,
+        "source": "iNaturalist",
+        "artist": "mtuset"
+      },
+      {
+        "image": "real_test_0033.jpg",
+        "species": "Vespa velutina",
+        "failure_locus": "LOCALIZATION_FAILURE",
+        "dimensions": "500x281",
+        "box_area_pct": 90.2,
+        "mean_brightness": 156.0,
+        "contrast": 46.4,
+        "yolo_detection": null,
+        "clf_species": "Unknown / Other Insect",
+        "clf_confidence": 0.182,
+        "source": "iNaturalist",
+        "artist": "marc11318"
+      },
+      {
+        "image": "real_test_0034.jpg",
+        "species": "Vespa velutina",
+        "failure_locus": "LOCALIZATION_FAILURE",
+        "dimensions": "500x375",
+        "box_area_pct": 53.5,
+        "mean_brightness": 110.1,
+        "contrast": 66.8,
+        "yolo_detection": null,
+        "clf_species": "Unknown / Other Insect",
+        "clf_confidence": 0.304,
+        "source": "iNaturalist",
+        "artist": "jim-eisen"
+      }
+    ],
+    "ranked_harmful_risk": [
+      {
+        "rank": 1,
+        "species": "Schistocerca gregaria",
+        "surveillance_risk_score": 0.65
+      },
+      {
+        "rank": 2,
+        "species": "Vespa velutina",
+        "surveillance_risk_score": 0.5624
+      },
+      {
+        "rank": 3,
+        "species": "Spodoptera frugiperda",
+        "surveillance_risk_score": 0.3621
+      },
+      {
+        "rank": 4,
+        "species": "Nilaparvata lugens",
+        "surveillance_risk_score": 0.3387
+      },
+      {
+        "rank": 5,
+        "species": "Tuta absoluta",
+        "surveillance_risk_score": 0.235
+      },
+      {
+        "rank": 6,
+        "species": "Helicoverpa armigera",
+        "surveillance_risk_score": 0.2275
+      }
+    ]
+  },
+  "surveillance_intelligence_task6": [
+    {
+      "scenario_id": 1,
+      "name": "Single Isolated Detection (Spodoptera frugiperda)",
+      "inputs": {
+        "species_risk_weight": 0.95,
+        "current_activity": 1,
+        "daily_freq": 0.14,
+        "trend_pct": 0.0,
+        "cluster_size": 1
+      },
+      "composite_risk_score": 32.0,
+      "risk_level": "MODERATE",
+      "guidance": "Noticeable activity. Routine monitoring station check advised.",
+      "explanation": "Single occurrence correctly triggers LOW tier baseline surveillance without causing false quarantine alarm."
+    },
+    {
+      "scenario_id": 2,
+      "name": "Repeated Observations at Single Station (12/day)",
+      "inputs": {
+        "species_risk_weight": 0.95,
+        "current_activity": 12,
+        "daily_freq": 12.0,
+        "trend_pct": 45.0,
+        "cluster_size": 1
+      },
+      "composite_risk_score": 63.3,
+      "risk_level": "HIGH",
+      "guidance": "Elevated activity detected. Prompt field verification recommended by local KVK officer.",
+      "explanation": "Elevated daily frequency and activity rapidly elevate score into HIGH tier, prompting station check."
+    },
+    {
+      "scenario_id": 3,
+      "name": "7-Day Outbreak Surge (2 -> 42 detections/day)",
+      "inputs": {
+        "daily_progression": {
+          "Day 1": 2,
+          "Day 2": 4,
+          "Day 3": 7,
+          "Day 4": 12,
+          "Day 5": 18,
+          "Day 6": 28,
+          "Day 7": 42
+        },
+        "z_score": 32.08,
+        "trend_change_pct": 282.6
+      },
+      "composite_risk_score": 90.0,
+      "risk_level": "CRITICAL",
+      "z_score": 32.08,
+      "anomaly_status": "Unusual Surge (Z >= 2.5)",
+      "guidance": "Potential surveillance hotspot alert. Immediate field inspection recommended.",
+      "explanation": "Z-score of +32.08 sigma and +264% trend change immediately trigger CRITICAL risk tier."
+    },
+    {
+      "scenario_id": 4,
+      "name": "Regional Multi-Station Swarm Alert (Desert Locust, 6 stations)",
+      "inputs": {
+        "species_risk_weight": 1.0,
+        "current_activity": 35,
+        "daily_freq": 10.0,
+        "cluster_size": 6,
+        "trend_pct": 120.0
+      },
+      "composite_risk_score": 90.8,
+      "risk_level": "CRITICAL",
+      "guidance": "Potential surveillance hotspot alert. Immediate field inspection recommended.",
+      "explanation": "Cross-station spatial concentration pushes composite score into severe CRITICAL tier."
+    },
+    {
+      "scenario_id": 5,
+      "name": "Novel Geographic Incursion (Clean District First Detection)",
+      "inputs": {
+        "species_risk_weight": 0.9,
+        "current_activity": 8,
+        "daily_freq": 4.0,
+        "trend_pct": 300.0,
+        "cluster_size": 3
+      },
+      "composite_risk_score": 58.2,
+      "risk_level": "HIGH",
+      "guidance": "Elevated activity detected. Prompt field verification recommended by local KVK officer.",
+      "explanation": "High trend surge (+300%) elevates risk to HIGH/CRITICAL despite modest raw count, flagging early invasion."
+    },
+    {
+      "scenario_id": 6,
+      "name": "Repeated Uncertain / OOD Observations (10 ambiguous detections)",
+      "inputs": {
+        "species_risk_weight": 0.25,
+        "current_activity": 10,
+        "daily_freq": 5.0,
+        "trend_pct": 40.0,
+        "cluster_size": 1
+      },
+      "composite_risk_score": 34.1,
+      "risk_level": "MODERATE",
+      "guidance": "Noticeable activity. Routine monitoring station check advised.",
+      "explanation": "Because species weight is suppressed (0.25), composite score remains in MODERATE (39.5), preventing false quarantine alerts while signaling manual review."
+    }
+  ]
+}

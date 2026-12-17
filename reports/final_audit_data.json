@@ -1,0 +1,280 @@
+{
+  "audit_timestamp": "2026-09-09T06:30:00Z",
+  "dataset_composition": {
+    "train_images": 218,
+    "val_images": 40,
+    "test_images": 40,
+    "total_images": 298,
+    "zero_leakage_verified": true
+  },
+  "test_ground_truth_instances": {
+    "0": 4,
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 3,
+    "5": 4,
+    "6": 4,
+    "7": 4,
+    "8": 4,
+    "9": 4
+  },
+  "reproduced_test_metrics": {
+    "overall": {
+      "precision": 0.549,
+      "recall": 0.4912,
+      "map50": 0.5635,
+      "map50_95": 0.3373,
+      "f1_score": 0.5185
+    },
+    "per_class": {
+      "Tuta absoluta": {
+        "test_instances": 4,
+        "precision": 0.6497,
+        "recall": 0.75,
+        "map50": 0.7485,
+        "map50_95": 0.5314
+      },
+      "Spodoptera frugiperda": {
+        "test_instances": 4,
+        "precision": 0.4809,
+        "recall": 0.5,
+        "map50": 0.4487,
+        "map50_95": 0.3061
+      },
+      "Helicoverpa armigera": {
+        "test_instances": 4,
+        "precision": 0.8749,
+        "recall": 0.75,
+        "map50": 0.785,
+        "map50_95": 0.5224
+      },
+      "Bactrocera dorsalis": {
+        "test_instances": 4,
+        "precision": 0.7602,
+        "recall": 0.8012,
+        "map50": 0.945,
+        "map50_95": 0.5582
+      },
+      "Nilaparvata lugens": {
+        "test_instances": 3,
+        "precision": 0.4901,
+        "recall": 0.3333,
+        "map50": 0.5,
+        "map50_95": 0.3997
+      },
+      "Schistocerca gregaria": {
+        "test_instances": 4,
+        "precision": 0.3845,
+        "recall": 0.25,
+        "map50": 0.2061,
+        "map50_95": 0.1164
+      },
+      "Apis cerana": {
+        "test_instances": 4,
+        "precision": 0.3782,
+        "recall": 0.25,
+        "map50": 0.3609,
+        "map50_95": 0.2504
+      },
+      "Tetragonula iridipennis": {
+        "test_instances": 4,
+        "precision": 0.511,
+        "recall": 0.5275,
+        "map50": 0.6654,
+        "map50_95": 0.2278
+      },
+      "Vespa velutina": {
+        "test_instances": 4,
+        "precision": 0.5691,
+        "recall": 0.25,
+        "map50": 0.57,
+        "map50_95": 0.2182
+      },
+      "Chrysoperla carnea": {
+        "test_instances": 4,
+        "precision": 0.3919,
+        "recall": 0.5,
+        "map50": 0.4051,
+        "map50_95": 0.2427
+      }
+    }
+  },
+  "confusion_analysis": {
+    "vespa_to_apis": 0,
+    "vespa_to_bactrocera": 0,
+    "vespa_to_background": 0,
+    "apis_to_vespa": 0,
+    "tetragonula_to_apis": 0,
+    "apis_to_tetragonula": 1
+  },
+  "hornet_specimen_multi_threshold": {
+    "conf_0.25": {
+      "threshold": 0.25,
+      "detection_count": 2,
+      "detections": [
+        {
+          "class_name": "Bactrocera dorsalis",
+          "class_idx": 3,
+          "confidence": 0.6862,
+          "bbox_xywhn": [
+            0.5508,
+            0.4807,
+            0.7384,
+            0.9467
+          ],
+          "bbox_xyxyn": [
+            0.1816,
+            0.0073,
+            0.92,
+            0.954
+          ]
+        },
+        {
+          "class_name": "Apis cerana",
+          "class_idx": 6,
+          "confidence": 0.4612,
+          "bbox_xywhn": [
+            0.554,
+            0.4703,
+            0.7308,
+            0.9407
+          ],
+          "bbox_xyxyn": [
+            0.1886,
+            0.0,
+            0.9194,
+            0.9407
+          ]
+        }
+      ]
+    },
+    "conf_0.1": {
+      "threshold": 0.1,
+      "detection_count": 2,
+      "detections": [
+        {
+          "class_name": "Bactrocera dorsalis",
+          "class_idx": 3,
+          "confidence": 0.6862,
+          "bbox_xywhn": [
+            0.5508,
+            0.4807,
+            0.7384,
+            0.9467
+          ],
+          "bbox_xyxyn": [
+            0.1816,
+            0.0073,
+            0.92,
+            0.954
+          ]
+        },
+        {
+          "class_name": "Apis cerana",
+          "class_idx": 6,
+          "confidence": 0.4612,
+          "bbox_xywhn": [
+            0.554,
+            0.4703,
+            0.7308,
+            0.9407
+          ],
+          "bbox_xyxyn": [
+            0.1886,
+            0.0,
+            0.9194,
+            0.9407
+          ]
+        }
+      ]
+    },
+    "conf_0.05": {
+      "threshold": 0.05,
+      "detection_count": 2,
+      "detections": [
+        {
+          "class_name": "Bactrocera dorsalis",
+          "class_idx": 3,
+          "confidence": 0.6862,
+          "bbox_xywhn": [
+            0.5508,
+            0.4807,
+            0.7384,
+            0.9467
+          ],
+          "bbox_xyxyn": [
+            0.1816,
+            0.0073,
+            0.92,
+            0.954
+          ]
+        },
+        {
+          "class_name": "Apis cerana",
+          "class_idx": 6,
+          "confidence": 0.4612,
+          "bbox_xywhn": [
+            0.554,
+            0.4703,
+            0.7308,
+            0.9407
+          ],
+          "bbox_xyxyn": [
+            0.1886,
+            0.0,
+            0.9194,
+            0.9407
+          ]
+        }
+      ]
+    },
+    "conf_0.01": {
+      "threshold": 0.01,
+      "detection_count": 2,
+      "detections": [
+        {
+          "class_name": "Bactrocera dorsalis",
+          "class_idx": 3,
+          "confidence": 0.6862,
+          "bbox_xywhn": [
+            0.5508,
+            0.4807,
+            0.7384,
+            0.9467
+          ],
+          "bbox_xyxyn": [
+            0.1816,
+            0.0073,
+            0.92,
+            0.954
+          ]
+        },
+        {
+          "class_name": "Apis cerana",
+          "class_idx": 6,
+          "confidence": 0.4612,
+          "bbox_xywhn": [
+            0.554,
+            0.4703,
+            0.7308,
+            0.9407
+          ],
+          "bbox_xyxyn": [
+            0.1886,
+            0.0,
+            0.9194,
+            0.9407
+          ]
+        }
+      ]
+    }
+  },
+  "baseline_comparison": {
+    "precision": 0.003,
+    "recall": 0.85,
+    "map50": 0.0578,
+    "map50_95": 0.0147,
+    "f1_score": 0.0061
+  }
+}

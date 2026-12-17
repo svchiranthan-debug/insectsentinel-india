@@ -1,0 +1,79 @@
+[
+  {
+    "specimen": "Tuta absoluta",
+    "image_path": "/Users/chiranthansv/.gemini/antigravity-ide/scratch/insectsentinel-india/data/demo/sample_1_tuta_absoluta.jpg",
+    "yolo_detection": "insect_detected (88%)",
+    "classifier_top1": "Nilaparvata lugens",
+    "classifier_confidence": 0.2575,
+    "entropy": 2.096,
+    "final_decision": "Unknown / Other Insect",
+    "is_ood_rejected": true,
+    "rejection_reason": "AI model confidence (27.0%) below threshold (60.0%) with high entropy (2.10). Specimen 'Nilaparvata lugens' rejected to Unknown class."
+  },
+  {
+    "specimen": "Spodoptera frugiperda",
+    "image_path": "/Users/chiranthansv/.gemini/antigravity-ide/scratch/insectsentinel-india/data/demo/sample_2_spodoptera_frugiperda.jpg",
+    "yolo_detection": "insect_detected (87%)",
+    "classifier_top1": "Spodoptera frugiperda",
+    "classifier_confidence": 0.3908,
+    "entropy": 1.902,
+    "final_decision": "Unknown / Other Insect",
+    "is_ood_rejected": true,
+    "rejection_reason": "AI model confidence (41.0%) below threshold (60.0%) with high entropy (1.90). Specimen 'Spodoptera frugiperda' rejected to Unknown class."
+  },
+  {
+    "specimen": "Apis cerana indica",
+    "image_path": "/Users/chiranthansv/.gemini/antigravity-ide/scratch/insectsentinel-india/data/demo/sample_3_apis_cerana.jpg",
+    "yolo_detection": "insect_detected (95%)",
+    "classifier_top1": "Nilaparvata lugens",
+    "classifier_confidence": 0.2486,
+    "entropy": 2.12,
+    "final_decision": "Unknown / Other Insect",
+    "is_ood_rejected": true,
+    "rejection_reason": "AI model confidence (26.1%) below threshold (60.0%) with high entropy (2.12). Specimen 'Nilaparvata lugens' rejected to Unknown class."
+  },
+  {
+    "specimen": "Vespa velutina",
+    "image_path": "/Users/chiranthansv/.gemini/antigravity-ide/scratch/insectsentinel-india/data/real_detector/images/test/real_test_0031.jpg",
+    "yolo_detection": "Vespa velutina (88%)",
+    "classifier_top1": "Apis cerana",
+    "classifier_confidence": 0.3477,
+    "entropy": 1.916,
+    "final_decision": "Unknown / Other Insect",
+    "is_ood_rejected": true,
+    "rejection_reason": "AI model confidence (36.5%) below threshold (60.0%) with high entropy (1.92). Specimen 'Apis cerana' rejected to Unknown class."
+  },
+  {
+    "specimen": "Helicoverpa armigera",
+    "image_path": "/Users/chiranthansv/.gemini/antigravity-ide/scratch/insectsentinel-india/data/real_detector/images/test/real_test_0008.jpg",
+    "yolo_detection": "Helicoverpa armigera (97%)",
+    "classifier_top1": "Tetragonula iridipennis",
+    "classifier_confidence": 0.3639,
+    "entropy": 1.985,
+    "final_decision": "Unknown / Other Insect",
+    "is_ood_rejected": true,
+    "rejection_reason": "AI model confidence (38.2%) below threshold (60.0%) with high entropy (1.99). Specimen 'Tetragonula iridipennis' rejected to Unknown class."
+  },
+  {
+    "specimen": "Unknown Forest Beetle",
+    "image_path": "/Users/chiranthansv/.gemini/antigravity-ide/scratch/insectsentinel-india/data/demo/sample_4_non_target_moth.jpg",
+    "yolo_detection": "insect_detected (92%)",
+    "classifier_top1": "Vespa velutina",
+    "classifier_confidence": 0.1858,
+    "entropy": 2.178,
+    "final_decision": "Unknown / Other Insect",
+    "is_ood_rejected": true,
+    "rejection_reason": "AI model confidence (19.5%) below threshold (60.0%) with high entropy (2.18). Specimen 'Vespa velutina' rejected to Unknown class."
+  },
+  {
+    "specimen": "User Hornet Specimen",
+    "image_path": "/Users/chiranthansv/.gemini/antigravity-ide/scratch/insectsentinel-india/scratch/hornet_user_specimen.png",
+    "yolo_detection": "Bactrocera dorsalis (69%)",
+    "classifier_top1": "Tetragonula iridipennis",
+    "classifier_confidence": 0.1618,
+    "entropy": 2.241,
+    "final_decision": "Unknown / Other Insect",
+    "is_ood_rejected": true,
+    "rejection_reason": "AI model confidence (17.0%) below threshold (60.0%) with high entropy (2.24). Specimen 'Tetragonula iridipennis' rejected to Unknown class."
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "split": "train",
+    "image_filename": "real_train_0112.jpg",
+    "class_name": "Schistocerca gregaria",
+    "bbox": [
+      0.5,
+      0.6338,
+      0.95,
+      0.5725
+    ],
+    "area_pct": 54.4,
+    "verification_image": "verify_01_train_real_train_0112.jpg"
+  },
+  {
+    "id": 2,
+    "split": "test",
+    "image_filename": "real_test_0014.jpg",
+    "class_name": "Bactrocera dorsalis",
+    "bbox": [
+      0.515,
+      0.5737,
+      0.7967,
+      0.7275
+    ],
+    "area_pct": 58.0,
+    "verification_image": "verify_02_test_real_test_0014.jpg"
+  },
+  {
+    "id": 3,
+    "split": "train",
+    "image_filename": "real_train_0026.jpg",
+    "class_name": "Spodoptera frugiperda",
+    "bbox": [
+      0.4525,
+      0.4713,
+      0.225,
+      0.7875
+    ],
+    "area_pct": 17.7,
+    "verification_image": "verify_03_train_real_train_0026.jpg"
+  },
+  {
+    "id": 4,
+    "split": "train",
+    "image_filename": "real_train_0187.jpg",
+    "class_name": "Vespa velutina",
+    "bbox": [
+      0.4838,
+      0.5526,
+      0.5975,
+      0.8947
+    ],
+    "area_pct": 53.5,
+    "verification_image": "verify_04_train_real_train_0187.jpg"
+  },
+  {
+    "id": 5,
+    "split": "train",
+    "image_filename": "real_train_0100.jpg",
+    "class_name": "Nilaparvata lugens",
+    "bbox": [
+      0.5,
+      0.4727,
+      0.95,
+      0.625
+    ],
+    "area_pct": 59.4,
+    "verification_image": "verify_05_train_real_train_0100.jpg"
+  },
+  {
+    "id": 6,
+    "split": "train",
+    "image_filename": "real_train_0048.jpg",
+    "class_name": "Helicoverpa armigera",
+    "bbox": [
+      0.4338,
+      0.5183,
+      0.5825,
+      0.95
+    ],
+    "area_pct": 55.3,
+    "verification_image": "verify_06_train_real_train_0048.jpg"
+  },
+  {
+    "id": 7,
+    "split": "test",
+    "image_filename": "real_test_0032.jpg",
+    "class_name": "Vespa velutina",
+    "bbox": [
+      0.5994,
+      0.3175,
+      0.4164,
+      0.335
+    ],
+    "area_pct": 13.9,
+    "verification_image": "verify_07_test_real_test_0032.jpg"
+  },
+  {
+    "id": 8,
+    "split": "train",
+    "image_filename": "real_train_0201.jpg",
+    "class_name": "Chrysoperla carnea",
+    "bbox": [
+      0.5212,
+      0.5,
+      0.4575,
+      0.95
+    ],
+    "area_pct": 43.5,
+    "verification_image": "verify_08_train_real_train_0201.jpg"
+  },
+  {
+    "id": 9,
+    "split": "val",
+    "image_filename": "real_val_0038.jpg",
+    "class_name": "Chrysoperla carnea",
+    "bbox": [
+      0.6012,
+      0.4732,
+      0.7975,
+      0.8214
+    ],
+    "area_pct": 65.5,
+    "verification_image": "verify_09_val_real_val_0038.jpg"
+  },
+  {
+    "id": 10,
+    "split": "val",
+    "image_filename": "real_val_0023.jpg",
+    "class_name": "Apis cerana",
+    "bbox": [
+      0.442,
+      0.5687,
+      0.6964,
+      0.3775
+    ],
+    "area_pct": 26.3,
+    "verification_image": "verify_10_val_real_val_0023.jpg"
+  },
+  {
+    "id": 11,
+    "split": "train",
+    "image_filename": "real_train_0197.jpg",
+    "class_name": "Chrysoperla carnea",
+    "bbox": [
+      0.4963,
+      0.5,
+      0.95,
+      0.95
+    ],
+    "area_pct": 90.2,
+    "verification_image": "verify_11_train_real_train_0197.jpg"
+  },
+  {
+    "id": 12,
+    "split": "train",
+    "image_filename": "real_train_0096.jpg",
+    "class_name": "Nilaparvata lugens",
+    "bbox": [
+      0.4644,
+      0.62,
+      0.9288,
+      0.67
+    ],
+    "area_pct": 62.2,
+    "verification_image": "verify_12_train_real_train_0096.jpg"
+  },
+  {
+    "id": 13,
+    "split": "train",
+    "image_filename": "real_train_0154.jpg",
+    "class_name": "Tetragonula iridipennis",
+    "bbox": [
+      0.6734,
+      0.4175,
+      0.6532,
+      0.67
+    ],
+    "area_pct": 43.8,
+    "verification_image": "verify_13_train_real_train_0154.jpg"
+  },
+  {
+    "id": 14,
+    "split": "train",
+    "image_filename": "real_train_0120.jpg",
+    "class_name": "Schistocerca gregaria",
+    "bbox": [
+      0.6333,
+      0.5637,
+      0.7267,
+      0.7075
+    ],
+    "area_pct": 51.4,
+    "verification_image": "verify_14_train_real_train_0120.jpg"
+  },
+  {
+    "id": 15,
+    "split": "train",
+    "image_filename": "real_train_0063.jpg",
+    "class_name": "Helicoverpa armigera",
+    "bbox": [
+      0.5489,
+      0.47,
+      0.9023,
+      0.81
+    ],
+    "area_pct": 73.1,
+    "verification_image": "verify_15_train_real_train_0063.jpg"
+  },
+  {
+    "id": 16,
+    "split": "train",
+    "image_filename": "real_train_0108.jpg",
+    "class_name": "Schistocerca gregaria",
+    "bbox": [
+      0.5975,
+      0.516,
+      0.745,
+      0.4808
+    ],
+    "area_pct": 35.8,
+    "verification_image": "verify_16_train_real_train_0108.jpg"
+  },
+  {
+    "id": 17,
+    "split": "test",
+    "image_filename": "real_test_0028.jpg",
+    "class_name": "Tetragonula iridipennis",
+    "bbox": [
+      0.435,
+      0.628,
+      0.68,
+      0.744
+    ],
+    "area_pct": 50.6,
+    "verification_image": "verify_17_test_real_test_0028.jpg"
+  },
+  {
+    "id": 18,
+    "split": "train",
+    "image_filename": "real_train_0105.jpg",
+    "class_name": "Schistocerca gregaria",
+    "bbox": [
+      0.55,
+      0.532,
+      0.58,
+      0.4098
+    ],
+    "area_pct": 23.8,
+    "verification_image": "verify_18_train_real_train_0105.jpg"
+  },
+  {
+    "id": 19,
+    "split": "train",
+    "image_filename": "real_train_0101.jpg",
+    "class_name": "Schistocerca gregaria",
+    "bbox": [
+      0.3837,
+      0.6053,
+      0.7675,
+      0.782
+    ],
+    "area_pct": 60.0,
+    "verification_image": "verify_19_train_real_train_0101.jpg"
+  },
+  {
+    "id": 20,
+    "split": "test",
+    "image_filename": "real_test_0018.jpg",
+    "class_name": "Nilaparvata lugens",
+    "bbox": [
+      0.4238,
+      0.5073,
+      0.5475,
+      0.3382
+    ],
+    "area_pct": 18.5,
+    "verification_image": "verify_20_test_real_test_0018.jpg"
+  }
+]

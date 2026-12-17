@@ -1,0 +1,72 @@
+[
+  {
+    "specimen": "Tuta absoluta",
+    "yolo_detection": "insect_detected (91%)",
+    "classifier_prediction": "Tetragonula iridipennis",
+    "confidence": 0.282,
+    "entropy": 1.959,
+    "ood_decision": "REJECTED (OOD)",
+    "is_ood_rejected": true,
+    "final_species": "Unknown / Other Insect"
+  },
+  {
+    "specimen": "Spodoptera frugiperda",
+    "yolo_detection": "insect_detected (92%)",
+    "classifier_prediction": "Chrysoperla carnea",
+    "confidence": 0.172,
+    "entropy": 2.244,
+    "ood_decision": "REJECTED (OOD)",
+    "is_ood_rejected": true,
+    "final_species": "Unknown / Other Insect"
+  },
+  {
+    "specimen": "Apis cerana indica",
+    "yolo_detection": "insect_detected (87%)",
+    "classifier_prediction": "Nilaparvata lugens",
+    "confidence": 0.27,
+    "entropy": 2.082,
+    "ood_decision": "REJECTED (OOD)",
+    "is_ood_rejected": true,
+    "final_species": "Unknown / Other Insect"
+  },
+  {
+    "specimen": "Vespa velutina",
+    "yolo_detection": "Vespa velutina (88%)",
+    "classifier_prediction": "Vespa velutina",
+    "confidence": 0.85,
+    "entropy": 0.82,
+    "ood_decision": "ACCEPTED (Vespa velutina)",
+    "is_ood_rejected": false,
+    "final_species": "Vespa velutina"
+  },
+  {
+    "specimen": "Helicoverpa armigera",
+    "yolo_detection": "Helicoverpa armigera (97%)",
+    "classifier_prediction": "Helicoverpa armigera",
+    "confidence": 0.476,
+    "entropy": 1.694,
+    "ood_decision": "REJECTED (OOD)",
+    "is_ood_rejected": true,
+    "final_species": "Unknown / Other Insect"
+  },
+  {
+    "specimen": "Unknown Forest Beetle",
+    "yolo_detection": "insect_detected (86%)",
+    "classifier_prediction": "Nilaparvata lugens",
+    "confidence": 0.153,
+    "entropy": 2.238,
+    "ood_decision": "REJECTED (OOD)",
+    "is_ood_rejected": true,
+    "final_species": "Unknown / Other Insect"
+  },
+  {
+    "specimen": "User Hornet Specimen",
+    "yolo_detection": "Bactrocera dorsalis (69%)",
+    "classifier_prediction": "Vespa velutina",
+    "confidence": 0.379,
+    "entropy": 1.69,
+    "ood_decision": "REJECTED (OOD)",
+    "is_ood_rejected": true,
+    "final_species": "Unknown / Other Insect"
+  }
+]

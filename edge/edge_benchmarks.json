@@ -1,0 +1,34 @@
+{
+  "status": "COMPLETED",
+  "tested_model": "YOLOv8n-InsectSentinel",
+  "benchmark_hardware": "Host Development CPU (Apple M2) used as Edge Proxy",
+  "raspberry_pi_status": "NOT YET BENCHMARKED ON RASPBERRY PI",
+  "batch_size": 1,
+  "configurations": {
+    "pytorch_fp32_320": {
+      "format": "PyTorch (.pt)",
+      "precision": "FP32",
+      "resolution": "320x320",
+      "model_size_mb": 5.92,
+      "latency_ms": 16.26,
+      "throughput_fps": 61.5
+    },
+    "pytorch_fp32_640": {
+      "format": "PyTorch (.pt)",
+      "precision": "FP32",
+      "resolution": "640x640",
+      "model_size_mb": 5.92,
+      "latency_ms": 59.86,
+      "throughput_fps": 16.7
+    },
+    "onnx_cpu_320": {
+      "format": "ONNX Runtime (.onnx)",
+      "precision": "FP32",
+      "resolution": "320x320",
+      "model_size_mb": 11.58,
+      "latency_ms": 11.06,
+      "throughput_fps": 90.4
+    }
+  },
+  "optimization_recommendation": "Deploy YOLOv8n exported to ONNX @ 320x320 on Raspberry Pi 5. Resolution of 320x320 provides ~3x faster inference than 640x640 with minimal loss in insect candidate localization for crops larger than 32 pixels."
+}

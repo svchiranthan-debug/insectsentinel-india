@@ -1,0 +1,681 @@
+{
+  "new_model_test_metrics": {
+    "total_test_samples": 39,
+    "accuracy": 0.7436,
+    "top1_accuracy": 0.7436,
+    "top3_accuracy": 0.9487,
+    "macro_precision": 0.7862,
+    "macro_recall": 0.7417,
+    "macro_f1": 0.7442,
+    "per_class": {
+      "Tuta absoluta": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "support": 4
+      },
+      "Spodoptera frugiperda": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "support": 4
+      },
+      "Helicoverpa armigera": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "support": 4
+      },
+      "Bactrocera dorsalis": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "support": 4
+      },
+      "Nilaparvata lugens": {
+        "precision": 0.6667,
+        "recall": 0.6667,
+        "f1": 0.6667,
+        "support": 3
+      },
+      "Schistocerca gregaria": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "support": 4
+      },
+      "Apis cerana": {
+        "precision": 0.6667,
+        "recall": 0.5,
+        "f1": 0.5714,
+        "support": 4
+      },
+      "Tetragonula iridipennis": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "support": 4
+      },
+      "Vespa velutina": {
+        "precision": 0.4286,
+        "recall": 0.75,
+        "f1": 0.5455,
+        "support": 4
+      },
+      "Chrysoperla carnea": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      }
+    },
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "avg_top1_confidence": 0.6551,
+    "avg_entropy": 1.114,
+    "avg_correct_confidence": 0.7269,
+    "avg_incorrect_confidence": 0.447,
+    "confidences": [
+      0.2982,
+      0.7117,
+      0.6944,
+      0.7918,
+      0.4352,
+      0.9036,
+      0.8225,
+      0.5213,
+      0.4049,
+      0.7472,
+      0.6883,
+      0.9354,
+      0.8037,
+      0.907,
+      0.8129,
+      0.2303,
+      0.3849,
+      0.8241,
+      0.9412,
+      0.3502,
+      0.5243,
+      0.9339,
+      0.147,
+      0.7183,
+      0.9658,
+      0.4785,
+      0.4416,
+      0.9227,
+      0.9381,
+      0.9319,
+      0.6757,
+      0.806,
+      0.7027,
+      0.155,
+      0.3076,
+      0.9263,
+      0.7046,
+      0.2842,
+      0.7779
+    ],
+    "entropies": [
+      1.9795,
+      1.1093,
+      0.7667,
+      0.9172,
+      1.6664,
+      0.4899,
+      0.7112,
+      1.6134,
+      1.7257,
+      0.8677,
+      1.165,
+      0.3726,
+      0.8259,
+      0.4666,
+      0.7478,
+      2.0935,
+      1.6325,
+      0.7685,
+      0.3203,
+      1.5583,
+      1.6011,
+      0.3657,
+      2.2304,
+      1.1144,
+      0.2107,
+      1.5004,
+      1.6597,
+      0.3614,
+      0.3164,
+      0.3724,
+      1.1676,
+      0.855,
+      1.2101,
+      2.2,
+      1.879,
+      0.391,
+      1.2164,
+      2.0033,
+      0.9913
+    ]
+  },
+  "old_model_test_metrics": {
+    "total_test_samples": 39,
+    "accuracy": 0.1538,
+    "top1_accuracy": 0.1538,
+    "top3_accuracy": 0.359,
+    "macro_precision": 0.1783,
+    "macro_recall": 0.15,
+    "macro_f1": 0.1356,
+    "per_class": {
+      "Tuta absoluta": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "support": 4
+      },
+      "Spodoptera frugiperda": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+      },
+      "Helicoverpa armigera": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+      },
+      "Bactrocera dorsalis": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+      },
+      "Nilaparvata lugens": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "Schistocerca gregaria": {
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333,
+        "support": 4
+      },
+      "Apis cerana": {
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1": 0.2222,
+        "support": 4
+      },
+      "Tetragonula iridipennis": {
+        "precision": 0.1667,
+        "recall": 0.25,
+        "f1": 0.2,
+        "support": 4
+      },
+      "Vespa velutina": {
+        "precision": 0.1667,
+        "recall": 0.25,
+        "f1": 0.2,
+        "support": 4
+      },
+      "Chrysoperla carnea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+      }
+    },
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "avg_top1_confidence": 0.263,
+    "avg_entropy": 2.0878,
+    "avg_correct_confidence": 0.2287,
+    "avg_incorrect_confidence": 0.2693,
+    "confidences": [
+      0.2582,
+      0.2105,
+      0.2778,
+      0.2331,
+      0.2387,
+      0.2821,
+      0.1719,
+      0.4194,
+      0.421,
+      0.3936,
+      0.2414,
+      0.274,
+      0.3181,
+      0.3442,
+      0.1979,
+      0.2077,
+      0.1894,
+      0.1933,
+      0.2233,
+      0.2802,
+      0.3295,
+      0.2222,
+      0.2186,
+      0.2837,
+      0.3337,
+      0.2675,
+      0.3139,
+      0.1426,
+      0.1481,
+      0.231,
+      0.2349,
+      0.3836,
+      0.2525,
+      0.1498,
+      0.2046,
+      0.3943,
+      0.1859,
+      0.3616,
+      0.2244
+    ],
+    "entropies": [
+      2.1023,
+      2.1835,
+      2.1067,
+      2.1527,
+      2.165,
+      2.0509,
+      2.2377,
+      1.9356,
+      1.8813,
+      1.9266,
+      2.1878,
+      2.0979,
+      1.9802,
+      1.9233,
+      2.1522,
+      2.1579,
+      2.0823,
+      2.1429,
+      2.1877,
+      1.9818,
+      1.9524,
+      2.0693,
+      2.2027,
+      2.0482,
+      2.0405,
+      2.0552,
+      1.9853,
+      2.2617,
+      2.2699,
+      2.1289,
+      2.1176,
+      1.8588,
+      2.1461,
+      2.2479,
+      2.1427,
+      1.9207,
+      2.2183,
+      1.9395,
+      2.1821
+    ]
+  },
+  "specific_specimens": [
+    {
+      "target": "Vespa velutina",
+      "predicted": "Vespa velutina",
+      "confidence": 0.8699,
+      "entropy": 0.7732,
+      "is_ood": false,
+      "final": "Vespa velutina"
+    },
+    {
+      "target": "Apis cerana",
+      "predicted": "Apis cerana",
+      "confidence": 0.9313,
+      "entropy": 0.5725,
+      "is_ood": false,
+      "final": "Apis cerana"
+    },
+    {
+      "target": "Tuta absoluta",
+      "predicted": "Vespa velutina",
+      "confidence": 0.3131,
+      "entropy": 1.9795,
+      "is_ood": true,
+      "final": "Unknown / Other Insect"
+    },
+    {
+      "target": "Spodoptera frugiperda",
+      "predicted": "Spodoptera frugiperda",
+      "confidence": 0.3394,
+      "entropy": 1.6939,
+      "is_ood": true,
+      "final": "Unknown / Other Insect"
+    },
+    {
+      "target": "Helicoverpa armigera",
+      "predicted": "Helicoverpa armigera",
+      "confidence": 0.3315,
+      "entropy": 2.0483,
+      "is_ood": true,
+      "final": "Unknown / Other Insect"
+    }
+  ],
+  "ood_tests": [
+    {
+      "specimen": "Unknown Forest Beetle",
+      "predicted": "Chrysoperla carnea",
+      "confidence": 0.1938,
+      "entropy": 2.2445,
+      "is_ood": true,
+      "final": "Unknown / Other Insect"
+    },
+    {
+      "specimen": "Background Foliage Negative",
+      "predicted": "Tuta absoluta",
+      "confidence": 0.2909,
+      "entropy": 1.771,
+      "is_ood": true,
+      "final": "Unknown / Other Insect"
+    }
+  ],
+  "user_hornet_specimen": {
+    "predicted_class": "Bactrocera dorsalis",
+    "top1_prob": 0.3601,
+    "adjusted_confidence": 0.3782,
+    "entropy": 1.7218,
+    "norm_entropy": 0.7478,
+    "is_ood": true,
+    "final_class": "Unknown / Other Insect",
+    "distribution": [
+      {
+        "species": "Tuta absoluta",
+        "logit": -2.4619,
+        "prob": 0.0227
+      },
+      {
+        "species": "Spodoptera frugiperda",
+        "logit": -3.183,
+        "prob": 0.011
+      },
+      {
+        "species": "Helicoverpa armigera",
+        "logit": -3.7905,
+        "prob": 0.006
+      },
+      {
+        "species": "Bactrocera dorsalis",
+        "logit": 0.3035,
+        "prob": 0.3601
+      },
+      {
+        "species": "Nilaparvata lugens",
+        "logit": -1.6992,
+        "prob": 0.0486
+      },
+      {
+        "species": "Schistocerca gregaria",
+        "logit": -1.4743,
+        "prob": 0.0609
+      },
+      {
+        "species": "Apis cerana",
+        "logit": -1.6165,
+        "prob": 0.0528
+      },
+      {
+        "species": "Tetragonula iridipennis",
+        "logit": -0.4802,
+        "prob": 0.1645
+      },
+      {
+        "species": "Vespa velutina",
+        "logit": -0.0364,
+        "prob": 0.2564
+      },
+      {
+        "species": "Chrysoperla carnea",
+        "logit": -2.7506,
+        "prob": 0.017
+      }
+    ]
+  }
+}

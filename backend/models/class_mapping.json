@@ -1,0 +1,27 @@
+{
+  "class_to_idx": {
+    "Tuta absoluta": 0,
+    "Spodoptera frugiperda": 1,
+    "Helicoverpa armigera": 2,
+    "Bactrocera dorsalis": 3,
+    "Nilaparvata lugens": 4,
+    "Schistocerca gregaria": 5,
+    "Apis cerana": 6,
+    "Tetragonula iridipennis": 7,
+    "Vespa velutina": 8,
+    "Chrysoperla carnea": 9
+  },
+  "idx_to_class": {
+    "0": "Tuta absoluta",
+    "1": "Spodoptera frugiperda",
+    "2": "Helicoverpa armigera",
+    "3": "Bactrocera dorsalis",
+    "4": "Nilaparvata lugens",
+    "5": "Schistocerca gregaria",
+    "6": "Apis cerana",
+    "7": "Tetragonula iridipennis",
+    "8": "Vespa velutina",
+    "9": "Chrysoperla carnea"
+  },
+  "count": 10
+}

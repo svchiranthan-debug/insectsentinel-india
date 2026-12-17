@@ -1,0 +1,349 @@
+{
+  "timestamp": "2026-09-09T06:22:16Z",
+  "model_architecture": "YOLOv8n (Ultralytics)",
+  "training_resolution": "640x640",
+  "training_hyperparameters": {
+    "epochs": 30,
+    "patience": 8,
+    "imgsz": 640,
+    "batch": 16,
+    "device": "cpu",
+    "duration_seconds": 2334.28
+  },
+  "dataset": {
+    "name": "InsectSentinel Real-Photograph Dataset V2 (Balanced)",
+    "total_images": 298,
+    "train_images": 218,
+    "val_images": 40,
+    "test_images": 40
+  },
+  "held_out_test_metrics": {
+    "overall": {
+      "precision": 0.549,
+      "recall": 0.4912,
+      "map50": 0.5635,
+      "map50_95": 0.3373,
+      "f1_score": 0.5185
+    },
+    "per_class": {
+      "Tuta absoluta": {
+        "class_idx": 0,
+        "test_instances": 4,
+        "status": "EVALUATED",
+        "precision": 0.6497,
+        "recall": 0.75,
+        "map50": 0.7485,
+        "map50_95": 0.5314
+      },
+      "Spodoptera frugiperda": {
+        "class_idx": 1,
+        "test_instances": 4,
+        "status": "EVALUATED",
+        "precision": 0.4809,
+        "recall": 0.5,
+        "map50": 0.4487,
+        "map50_95": 0.3061
+      },
+      "Helicoverpa armigera": {
+        "class_idx": 2,
+        "test_instances": 4,
+        "status": "EVALUATED",
+        "precision": 0.8749,
+        "recall": 0.75,
+        "map50": 0.785,
+        "map50_95": 0.5224
+      },
+      "Bactrocera dorsalis": {
+        "class_idx": 3,
+        "test_instances": 4,
+        "status": "EVALUATED",
+        "precision": 0.7602,
+        "recall": 0.8012,
+        "map50": 0.945,
+        "map50_95": 0.5582
+      },
+      "Nilaparvata lugens": {
+        "class_idx": 4,
+        "test_instances": 3,
+        "status": "EVALUATED",
+        "precision": 0.4901,
+        "recall": 0.3333,
+        "map50": 0.5,
+        "map50_95": 0.3997
+      },
+      "Schistocerca gregaria": {
+        "class_idx": 5,
+        "test_instances": 4,
+        "status": "EVALUATED",
+        "precision": 0.3845,
+        "recall": 0.25,
+        "map50": 0.2061,
+        "map50_95": 0.1164
+      },
+      "Apis cerana": {
+        "class_idx": 6,
+        "test_instances": 4,
+        "status": "EVALUATED",
+        "precision": 0.3782,
+        "recall": 0.25,
+        "map50": 0.3609,
+        "map50_95": 0.2504
+      },
+      "Tetragonula iridipennis": {
+        "class_idx": 7,
+        "test_instances": 4,
+        "status": "EVALUATED",
+        "precision": 0.511,
+        "recall": 0.5275,
+        "map50": 0.6654,
+        "map50_95": 0.2278
+      },
+      "Vespa velutina": {
+        "class_idx": 8,
+        "test_instances": 4,
+        "status": "EVALUATED",
+        "precision": 0.5691,
+        "recall": 0.25,
+        "map50": 0.57,
+        "map50_95": 0.2182
+      },
+      "Chrysoperla carnea": {
+        "class_idx": 9,
+        "test_instances": 4,
+        "status": "EVALUATED",
+        "precision": 0.3919,
+        "recall": 0.5,
+        "map50": 0.4051,
+        "map50_95": 0.2427
+      }
+    }
+  },
+  "baseline_comparison": {
+    "baseline": {
+      "precision": 0.3981,
+      "recall": 0.4175,
+      "map50": 0.3619,
+      "map50_95": 0.2196,
+      "f1_score": 0.4076
+    },
+    "new_model": {
+      "precision": 0.549,
+      "recall": 0.4912,
+      "map50": 0.5635,
+      "map50_95": 0.3373,
+      "f1_score": 0.5185
+    }
+  },
+  "confusion_matrix": [
+    [
+      3.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      3.0
+    ],
+    [
+      0.0,
+      0.0,
+      3.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      3.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      2.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      3.0
+    ],
+    [
+      1.0,
+      2.0,
+      1.0,
+      1.0,
+      1.0,
+      2.0,
+      3.0,
+      1.0,
+      3.0,
+      2.0,
+      0.0
+    ]
+  ],
+  "authentic_hornet_specimen": {
+    "conf_0_25": {
+      "detected_count": 2,
+      "vespa_velutina_detected": false,
+      "detections": [
+        {
+          "class_name": "Bactrocera dorsalis",
+          "class_idx": 3,
+          "confidence": 0.6862,
+          "bbox_xywh_norm": [
+            0.5508,
+            0.4807,
+            0.7384,
+            0.9467
+          ],
+          "bbox_xyxy_norm": [
+            0.1816,
+            0.0073,
+            0.92,
+            0.954
+          ]
+        },
+        {
+          "class_name": "Apis cerana",
+          "class_idx": 6,
+          "confidence": 0.4612,
+          "bbox_xywh_norm": [
+            0.554,
+            0.4703,
+            0.7308,
+            0.9407
+          ],
+          "bbox_xyxy_norm": [
+            0.1886,
+            0.0,
+            0.9194,
+            0.9407
+          ]
+        }
+      ]
+    },
+    "conf_0_01": {
+      "detected_count": 2,
+      "top_proposals": [
+        {
+          "class_name": "Bactrocera dorsalis",
+          "confidence": 0.6862,
+          "bbox_xywh_norm": [
+            0.5508,
+            0.4807,
+            0.7384,
+            0.9467
+          ]
+        },
+        {
+          "class_name": "Apis cerana",
+          "confidence": 0.4612,
+          "bbox_xywh_norm": [
+            0.554,
+            0.4703,
+            0.7308,
+            0.9407
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,567 @@
+{
+  "old_detector_metrics": {
+    "precision": 0.549,
+    "recall": 0.4912,
+    "f1_score": 0.5185,
+    "map50": 0.5635,
+    "map50_95": 0.3373,
+    "per_class": {
+      "Tuta absoluta": {
+        "precision": 0.6497,
+        "recall": 0.75,
+        "map50": 0.7485,
+        "map50_95": 0.5314
+      },
+      "Spodoptera frugiperda": {
+        "precision": 0.4809,
+        "recall": 0.5,
+        "map50": 0.4487,
+        "map50_95": 0.3061
+      },
+      "Helicoverpa armigera": {
+        "precision": 0.8749,
+        "recall": 0.75,
+        "map50": 0.785,
+        "map50_95": 0.5224
+      },
+      "Bactrocera dorsalis": {
+        "precision": 0.7602,
+        "recall": 0.8012,
+        "map50": 0.945,
+        "map50_95": 0.5582
+      },
+      "Nilaparvata lugens": {
+        "precision": 0.4901,
+        "recall": 0.3333,
+        "map50": 0.5,
+        "map50_95": 0.3997
+      },
+      "Schistocerca gregaria": {
+        "precision": 0.3845,
+        "recall": 0.25,
+        "map50": 0.2061,
+        "map50_95": 0.1164
+      },
+      "Apis cerana": {
+        "precision": 0.3782,
+        "recall": 0.25,
+        "map50": 0.3609,
+        "map50_95": 0.2504
+      },
+      "Tetragonula iridipennis": {
+        "precision": 0.511,
+        "recall": 0.5275,
+        "map50": 0.6654,
+        "map50_95": 0.2278
+      },
+      "Vespa velutina": {
+        "precision": 0.5691,
+        "recall": 0.25,
+        "map50": 0.57,
+        "map50_95": 0.2182
+      },
+      "Chrysoperla carnea": {
+        "precision": 0.3919,
+        "recall": 0.5,
+        "map50": 0.4051,
+        "map50_95": 0.2427
+      }
+    }
+  },
+  "new_detector_metrics": {
+    "precision": 0.6221,
+    "recall": 0.4751,
+    "f1_score": 0.5387,
+    "map50": 0.5613,
+    "map50_95": 0.3421,
+    "per_class": {
+      "Tuta absoluta": {
+        "precision": 0.7483,
+        "recall": 0.75,
+        "map50": 0.7325,
+        "map50_95": 0.5782
+      },
+      "Spodoptera frugiperda": {
+        "precision": 0.634,
+        "recall": 0.451,
+        "map50": 0.456,
+        "map50_95": 0.3257
+      },
+      "Helicoverpa armigera": {
+        "precision": 0.5515,
+        "recall": 0.75,
+        "map50": 0.745,
+        "map50_95": 0.5043
+      },
+      "Bactrocera dorsalis": {
+        "precision": 0.3502,
+        "recall": 0.5,
+        "map50": 0.6512,
+        "map50_95": 0.3593
+      },
+      "Nilaparvata lugens": {
+        "precision": 1.0,
+        "recall": 0.5782,
+        "map50": 0.665,
+        "map50_95": 0.5985
+      },
+      "Schistocerca gregaria": {
+        "precision": 0.8085,
+        "recall": 0.5,
+        "map50": 0.7381,
+        "map50_95": 0.2152
+      },
+      "Apis cerana": {
+        "precision": 0.303,
+        "recall": 0.25,
+        "map50": 0.213,
+        "map50_95": 0.103
+      },
+      "Tetragonula iridipennis": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "map50": 0.2414,
+        "map50_95": 0.0944
+      },
+      "Vespa velutina": {
+        "precision": 1.0,
+        "recall": 0.4715,
+        "map50": 0.5144,
+        "map50_95": 0.2659
+      },
+      "Chrysoperla carnea": {
+        "precision": 0.8253,
+        "recall": 0.5,
+        "map50": 0.6562,
+        "map50_95": 0.3759
+      }
+    }
+  },
+  "specimens": [
+    {
+      "specimen": "Vespa velutina",
+      "old_yolo": {
+        "class": "Vespa velutina",
+        "confidence": 0.876,
+        "bbox": [
+          0.233,
+          0.0,
+          0.651,
+          0.983
+        ]
+      },
+      "new_yolo": {
+        "class": "Vespa velutina",
+        "confidence": 0.696,
+        "bbox": [
+          0.244,
+          0.025,
+          0.731,
+          0.924
+        ]
+      },
+      "pipeline_classification": {
+        "species": "Vespa velutina",
+        "genus": "Vespa",
+        "family": "Vespidae",
+        "category": "Predatory",
+        "common_name": "Asian Hornet / Yellow-Legged Hornet",
+        "confidence": 0.901,
+        "entropy": 0.653,
+        "normalized_entropy": 0.284,
+        "viewpoint": "Top",
+        "risk_weight": 0.78,
+        "notes": "Classified via Ultralytics YOLO + EfficientNet-B0 (Production Model). Viewpoint: Top (Modifier 1.05).",
+        "framework": "Ultralytics YOLO + EfficientNet-B0 (Production Model)",
+        "top5": [
+          {
+            "species": "Vespa velutina",
+            "probability": 0.8581
+          },
+          {
+            "species": "Schistocerca gregaria",
+            "probability": 0.0501
+          },
+          {
+            "species": "Tetragonula iridipennis",
+            "probability": 0.0324
+          },
+          {
+            "species": "Apis cerana",
+            "probability": 0.0294
+          },
+          {
+            "species": "Bactrocera dorsalis",
+            "probability": 0.0077
+          }
+        ],
+        "is_ood_rejected": false,
+        "ood_threshold": 0.6,
+        "rejection_reason": null
+      }
+    },
+    {
+      "specimen": "Apis cerana",
+      "old_yolo": {
+        "class": "Apis cerana",
+        "confidence": 0.529,
+        "bbox": [
+          0.0,
+          0.035,
+          0.954,
+          0.959
+        ]
+      },
+      "new_yolo": {
+        "class": "Apis cerana",
+        "confidence": 0.353,
+        "bbox": [
+          0.0,
+          0.008,
+          0.983,
+          0.982
+        ]
+      },
+      "pipeline_classification": {
+        "species": "Apis cerana",
+        "genus": "Apis",
+        "family": "Apidae",
+        "category": "Beneficial",
+        "common_name": "Indian Honey Bee",
+        "confidence": 0.678,
+        "entropy": 1.297,
+        "normalized_entropy": 0.563,
+        "viewpoint": "Top",
+        "risk_weight": 0.1,
+        "notes": "Classified via Ultralytics YOLO + EfficientNet-B0 (Production Model). Viewpoint: Top (Modifier 1.05).",
+        "framework": "Ultralytics YOLO + EfficientNet-B0 (Production Model)",
+        "top5": [
+          {
+            "species": "Apis cerana",
+            "probability": 0.6461
+          },
+          {
+            "species": "Helicoverpa armigera",
+            "probability": 0.1341
+          },
+          {
+            "species": "Bactrocera dorsalis",
+            "probability": 0.0609
+          },
+          {
+            "species": "Chrysoperla carnea",
+            "probability": 0.0434
+          },
+          {
+            "species": "Tetragonula iridipennis",
+            "probability": 0.0399
+          }
+        ],
+        "is_ood_rejected": false,
+        "ood_threshold": 0.6,
+        "rejection_reason": null
+      }
+    },
+    {
+      "specimen": "Tuta absoluta",
+      "old_yolo": {
+        "class": "Vespa velutina",
+        "confidence": 0.252,
+        "bbox": [
+          0.471,
+          0.0,
+          0.529,
+          0.545
+        ]
+      },
+      "new_yolo": {
+        "class": "Tetragonula iridipennis",
+        "confidence": 0.359,
+        "bbox": [
+          0.002,
+          0.0,
+          0.689,
+          0.502
+        ]
+      },
+      "pipeline_classification": {
+        "species": "Unknown / Other Insect",
+        "genus": "Incertae",
+        "family": "Unclassified",
+        "category": "Unknown / Other Insect",
+        "common_name": "Unidentified / Non-Target Insect",
+        "confidence": 0.383,
+        "entropy": 2.005,
+        "normalized_entropy": 0.871,
+        "viewpoint": "Top",
+        "risk_weight": 0.25,
+        "notes": "AI model confidence (38.3%) below threshold (60.0%) with high entropy (2.00). Specimen 'Vespa velutina' rejected to Unknown class.",
+        "framework": "Ultralytics YOLO + EfficientNet-B0 (Production Model)",
+        "top5": [
+          {
+            "species": "Vespa velutina",
+            "probability": 0.3646
+          },
+          {
+            "species": "Bactrocera dorsalis",
+            "probability": 0.1356
+          },
+          {
+            "species": "Tetragonula iridipennis",
+            "probability": 0.0858
+          },
+          {
+            "species": "Schistocerca gregaria",
+            "probability": 0.0801
+          },
+          {
+            "species": "Nilaparvata lugens",
+            "probability": 0.0699
+          }
+        ],
+        "is_ood_rejected": true,
+        "ood_threshold": 0.6,
+        "rejection_reason": "AI model confidence (38.3%) below threshold (60.0%) with high entropy (2.00). Specimen 'Vespa velutina' rejected to Unknown class."
+      }
+    },
+    {
+      "specimen": "Spodoptera frugiperda",
+      "old_yolo": {
+        "class": "Schistocerca gregaria",
+        "confidence": 0.242,
+        "bbox": [
+          0.261,
+          0.047,
+          0.739,
+          0.8
+        ]
+      },
+      "new_yolo": {
+        "class": "Tuta absoluta",
+        "confidence": 0.268,
+        "bbox": [
+          0.274,
+          0.067,
+          0.38,
+          0.712
+        ]
+      },
+      "pipeline_classification": {
+        "species": "Spodoptera frugiperda",
+        "genus": "Spodoptera",
+        "family": "Noctuidae",
+        "category": "Invasive / Agricultural Pest",
+        "common_name": "Fall Armyworm",
+        "confidence": 0.652,
+        "entropy": 1.341,
+        "normalized_entropy": 0.582,
+        "viewpoint": "Top",
+        "risk_weight": 0.95,
+        "notes": "Classified via Ultralytics YOLO + EfficientNet-B0 (Production Model). Viewpoint: Top (Modifier 1.05).",
+        "framework": "Ultralytics YOLO + EfficientNet-B0 (Production Model)",
+        "top5": [
+          {
+            "species": "Spodoptera frugiperda",
+            "probability": 0.6205
+          },
+          {
+            "species": "Nilaparvata lugens",
+            "probability": 0.1106
+          },
+          {
+            "species": "Helicoverpa armigera",
+            "probability": 0.0879
+          },
+          {
+            "species": "Tuta absoluta",
+            "probability": 0.0686
+          },
+          {
+            "species": "Vespa velutina",
+            "probability": 0.0574
+          }
+        ],
+        "is_ood_rejected": false,
+        "ood_threshold": 0.6,
+        "rejection_reason": null
+      }
+    },
+    {
+      "specimen": "Helicoverpa armigera",
+      "old_yolo": {
+        "class": "Helicoverpa armigera",
+        "confidence": 0.972,
+        "bbox": [
+          0.058,
+          0.21,
+          0.92,
+          0.754
+        ]
+      },
+      "new_yolo": {
+        "class": "Helicoverpa armigera",
+        "confidence": 0.701,
+        "bbox": [
+          0.06,
+          0.177,
+          0.916,
+          0.775
+        ]
+      },
+      "pipeline_classification": {
+        "species": "Unknown / Other Insect",
+        "genus": "Incertae",
+        "family": "Unclassified",
+        "category": "Unknown / Other Insect",
+        "common_name": "Unidentified / Non-Target Insect",
+        "confidence": 0.389,
+        "entropy": 1.905,
+        "normalized_entropy": 0.827,
+        "viewpoint": "Top",
+        "risk_weight": 0.25,
+        "notes": "AI model confidence (38.9%) below threshold (60.0%) with high entropy (1.90). Specimen 'Helicoverpa armigera' rejected to Unknown class.",
+        "framework": "Ultralytics YOLO + EfficientNet-B0 (Production Model)",
+        "top5": [
+          {
+            "species": "Helicoverpa armigera",
+            "probability": 0.3703
+          },
+          {
+            "species": "Apis cerana",
+            "probability": 0.1908
+          },
+          {
+            "species": "Bactrocera dorsalis",
+            "probability": 0.1099
+          },
+          {
+            "species": "Tetragonula iridipennis",
+            "probability": 0.0914
+          },
+          {
+            "species": "Chrysoperla carnea",
+            "probability": 0.0513
+          }
+        ],
+        "is_ood_rejected": true,
+        "ood_threshold": 0.6,
+        "rejection_reason": "AI model confidence (38.9%) below threshold (60.0%) with high entropy (1.90). Specimen 'Helicoverpa armigera' rejected to Unknown class."
+      }
+    },
+    {
+      "specimen": "Unknown Forest Beetle",
+      "old_yolo": null,
+      "new_yolo": {
+        "class": "Tuta absoluta",
+        "confidence": 0.175,
+        "bbox": [
+          0.03,
+          0.003,
+          0.97,
+          0.992
+        ]
+      },
+      "pipeline_classification": {
+        "species": "Unknown / Other Insect",
+        "genus": "Incertae",
+        "family": "Unclassified",
+        "category": "Unknown / Other Insect",
+        "common_name": "Unidentified / Non-Target Insect",
+        "confidence": 0.167,
+        "entropy": 2.259,
+        "normalized_entropy": 0.981,
+        "viewpoint": "Top",
+        "risk_weight": 0.25,
+        "notes": "AI model confidence (16.7%) below threshold (60.0%) with high entropy (2.26). Specimen 'Chrysoperla carnea' rejected to Unknown class.",
+        "framework": "Ultralytics YOLO + EfficientNet-B0 (Production Model)",
+        "top5": [
+          {
+            "species": "Chrysoperla carnea",
+            "probability": 0.1593
+          },
+          {
+            "species": "Tetragonula iridipennis",
+            "probability": 0.1329
+          },
+          {
+            "species": "Tuta absoluta",
+            "probability": 0.1261
+          },
+          {
+            "species": "Nilaparvata lugens",
+            "probability": 0.1132
+          },
+          {
+            "species": "Vespa velutina",
+            "probability": 0.0989
+          }
+        ],
+        "is_ood_rejected": true,
+        "ood_threshold": 0.6,
+        "rejection_reason": "AI model confidence (16.7%) below threshold (60.0%) with high entropy (2.26). Specimen 'Chrysoperla carnea' rejected to Unknown class."
+      }
+    },
+    {
+      "specimen": "User Hornet Specimen",
+      "old_yolo": {
+        "class": "Bactrocera dorsalis",
+        "confidence": 0.686,
+        "bbox": [
+          0.182,
+          0.007,
+          0.738,
+          0.947
+        ]
+      },
+      "new_yolo": {
+        "class": "Bactrocera dorsalis",
+        "confidence": 0.873,
+        "bbox": [
+          0.189,
+          0.043,
+          0.715,
+          0.897
+        ]
+      },
+      "pipeline_classification": {
+        "species": "Unknown / Other Insect",
+        "genus": "Incertae",
+        "family": "Unclassified",
+        "category": "Unknown / Other Insect",
+        "common_name": "Unidentified / Non-Target Insect",
+        "confidence": 0.43,
+        "entropy": 1.603,
+        "normalized_entropy": 0.696,
+        "viewpoint": "Top",
+        "risk_weight": 0.25,
+        "notes": "AI model confidence (43.0%) below threshold (60.0%) with high entropy (1.60). Specimen 'Vespa velutina' rejected to Unknown class.",
+        "framework": "Ultralytics YOLO + EfficientNet-B0 (Production Model)",
+        "top5": [
+          {
+            "species": "Vespa velutina",
+            "probability": 0.4093
+          },
+          {
+            "species": "Bactrocera dorsalis",
+            "probability": 0.2634
+          },
+          {
+            "species": "Tetragonula iridipennis",
+            "probability": 0.1246
+          },
+          {
+            "species": "Apis cerana",
+            "probability": 0.0837
+          },
+          {
+            "species": "Nilaparvata lugens",
+            "probability": 0.061
+          }
+        ],
+        "is_ood_rejected": true,
+        "ood_threshold": 0.6,
+        "rejection_reason": "AI model confidence (43.0%) below threshold (60.0%) with high entropy (1.60). Specimen 'Vespa velutina' rejected to Unknown class."
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# InsectSentinel India — Edge Station Configuration
+# Target Hardware: Raspberry Pi 5 (8GB RAM, Broadcom BCM2712 Quad-core ARM Cortex-A76 @ 2.4GHz)
+
+station:
+  station_id: "BLR-001"
+  station_name: "GKVK Agricultural Research Station BLR-001"
+  location_name: "Bengaluru, Karnataka"
+  latitude: 13.0827
+  longitude: 77.5877
+  elevation_m: 920
+  crop_type: "Tomato & Polyhouse Vegetables"
+
+camera:
+  capture_mode: "interval" # Options: continuous, interval, motion-triggered
+  capture_interval_seconds: 10
+  source_type: "usb" # Options: usb, csi, file_mock
+  camera_index: 0
+  image_width: 1920
+  image_height: 1080
+  default_viewpoint: "Top (Dorsal)"
+
+models:
+  detector_weights: "../backend/models/yolov8n_insects.pt"
+  detector_imgsz: 320
+  classifier_arch: "EfficientNet-B0"
+  classifier_weights: "../backend/models/efficientnet_b0_insects.pt"
+  confidence_threshold: 0.25
+  ood_threshold: 0.60
+  device: "cpu" # Raspberry Pi 5 runs optimized CPU execution
+
+storage:
+  buffer_db_path: "edge_buffer.db"
+  evidence_dir: "evidence_crops"
+  max_buffered_records: 50000
+
+network:
+  api_base_url: "http://127.0.0.1:8005/api"
+  ingest_endpoint: "/observations"
+  health_endpoint: "/health"
+  sync_interval_seconds: 5
+  sync_batch_size: 10
+  max_retries: 5
+  timeout_seconds: 4.0

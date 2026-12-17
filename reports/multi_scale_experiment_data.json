@@ -1,0 +1,4287 @@
+{
+  "timestamp": "2026-09-10T12:40:55Z",
+  "dataset_v5_summary": {
+    "total_images": 397,
+    "train": 302,
+    "val": 55,
+    "test": 40
+  },
+  "experiments": {
+    "ExpA_YOLOv8n_v3_Baseline": {
+      "overall": {
+        "precision": 57.83,
+        "recall": 46.67,
+        "f1": 48.21,
+        "total_tp": 18,
+        "total_fp": 15,
+        "total_fn": 21
+      },
+      "per_class": {
+        "Tuta absoluta": {
+          "precision": 60.0,
+          "recall": 75.0,
+          "f1": 66.67,
+          "tp": 3,
+          "fp": 2,
+          "fn": 1
+        },
+        "Spodoptera frugiperda": {
+          "precision": 66.67,
+          "recall": 50.0,
+          "f1": 57.14,
+          "tp": 2,
+          "fp": 1,
+          "fn": 2
+        },
+        "Helicoverpa armigera": {
+          "precision": 50.0,
+          "recall": 75.0,
+          "f1": 60.0,
+          "tp": 3,
+          "fp": 3,
+          "fn": 1
+        },
+        "Bactrocera dorsalis": {
+          "precision": 60.0,
+          "recall": 75.0,
+          "f1": 66.67,
+          "tp": 3,
+          "fp": 2,
+          "fn": 1
+        },
+        "Nilaparvata lugens": {
+          "precision": 66.67,
+          "recall": 66.67,
+          "f1": 66.67,
+          "tp": 2,
+          "fp": 1,
+          "fn": 1
+        },
+        "Schistocerca gregaria": {
+          "precision": 50.0,
+          "recall": 25.0,
+          "f1": 33.33,
+          "tp": 1,
+          "fp": 1,
+          "fn": 3
+        },
+        "Apis cerana": {
+          "precision": 25.0,
+          "recall": 25.0,
+          "f1": 25.0,
+          "tp": 1,
+          "fp": 3,
+          "fn": 3
+        },
+        "Tetragonula iridipennis": {
+          "precision": 50.0,
+          "recall": 25.0,
+          "f1": 33.33,
+          "tp": 1,
+          "fp": 1,
+          "fn": 3
+        },
+        "Vespa velutina": {
+          "precision": 50.0,
+          "recall": 25.0,
+          "f1": 33.33,
+          "tp": 1,
+          "fp": 1,
+          "fn": 3
+        },
+        "Chrysoperla carnea": {
+          "precision": 100.0,
+          "recall": 25.0,
+          "f1": 40.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3
+        }
+      },
+      "scale_buckets": {
+        "<3%": {
+          "gt": 0,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "3-5%": {
+          "gt": 0,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "5-10%": {
+          "gt": 2,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "10-20%": {
+          "gt": 7,
+          "detected": 2,
+          "recall": 28.57
+        },
+        ">20%": {
+          "gt": 30,
+          "detected": 16,
+          "recall": 53.33
+        }
+      },
+      "detailed": [
+        {
+          "image": "real_test_0000.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 7,
+              "conf": 0.359
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 0,
+              "class_name": "Tuta absoluta",
+              "area_pct": 24.03
+            }
+          ]
+        },
+        {
+          "image": "real_test_0001.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 0,
+              "iou": 0.876,
+              "conf": 0.961
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0002.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 0,
+              "iou": 0.812,
+              "conf": 0.673
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0003.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 0,
+              "iou": 0.913,
+              "conf": 0.96
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0004.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 0,
+              "conf": 0.268
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 1,
+              "class_name": "Spodoptera frugiperda",
+              "area_pct": 46.2
+            }
+          ]
+        },
+        {
+          "image": "real_test_0005.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 1,
+              "iou": 0.851,
+              "conf": 0.93
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0006.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 1,
+              "cls": 1,
+              "iou": 0.799,
+              "conf": 0.289
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 0,
+              "conf": 0.865
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0007.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 1,
+              "class_name": "Spodoptera frugiperda",
+              "area_pct": 40.35
+            }
+          ]
+        },
+        {
+          "image": "real_test_0008.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 2,
+              "iou": 0.84,
+              "conf": 0.701
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0009.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 2,
+              "conf": 0.422
+            },
+            {
+              "pred_idx": 1,
+              "cls": 2,
+              "conf": 0.307
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 2,
+              "class_name": "Helicoverpa armigera",
+              "area_pct": 16.69
+            }
+          ]
+        },
+        {
+          "image": "real_test_0010.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 2,
+              "iou": 0.796,
+              "conf": 0.675
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0011.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 2,
+              "iou": 0.903,
+              "conf": 0.949
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0012.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 3,
+              "conf": 0.648
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 3,
+              "class_name": "Bactrocera dorsalis",
+              "area_pct": 90.25
+            }
+          ]
+        },
+        {
+          "image": "real_test_0013.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 3,
+              "iou": 0.753,
+              "conf": 0.838
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0014.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 3,
+              "iou": 0.683,
+              "conf": 0.93
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0015.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 3,
+              "iou": 0.833,
+              "conf": 0.495
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0016.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 1,
+              "cls": 4,
+              "iou": 0.891,
+              "conf": 0.29
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 1,
+              "conf": 0.464
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0017.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 4,
+              "iou": 0.755,
+              "conf": 0.822
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 4,
+              "conf": 0.284
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0018.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 4,
+              "class_name": "Nilaparvata lugens",
+              "area_pct": 18.52
+            }
+          ]
+        },
+        {
+          "image": "real_test_0019.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 5,
+              "iou": 0.819,
+              "conf": 0.436
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0020.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 5,
+              "class_name": "Schistocerca gregaria",
+              "area_pct": 81.23
+            }
+          ]
+        },
+        {
+          "image": "real_test_0021.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 5,
+              "conf": 0.857
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 5,
+              "class_name": "Schistocerca gregaria",
+              "area_pct": 47.82
+            }
+          ]
+        },
+        {
+          "image": "real_test_0022.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 5,
+              "class_name": "Schistocerca gregaria",
+              "area_pct": 10.42
+            }
+          ]
+        },
+        {
+          "image": "real_test_0023.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 6,
+              "iou": 0.935,
+              "conf": 0.353
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 6,
+              "conf": 0.33
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0024.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 6,
+              "conf": 0.699
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 6,
+              "class_name": "Apis cerana",
+              "area_pct": 15.91
+            }
+          ]
+        },
+        {
+          "image": "real_test_0025.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 3,
+              "conf": 0.463
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 6,
+              "class_name": "Apis cerana",
+              "area_pct": 63.57
+            }
+          ]
+        },
+        {
+          "image": "real_test_0026.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 6,
+              "class_name": "Apis cerana",
+              "area_pct": 31.03
+            }
+          ]
+        },
+        {
+          "image": "real_test_0027.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 7,
+              "iou": 0.62,
+              "conf": 0.298
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0028.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.458
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 7,
+              "class_name": "Tetragonula iridipennis",
+              "area_pct": 50.59
+            }
+          ]
+        },
+        {
+          "image": "real_test_0029.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 6,
+              "conf": 0.321
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 7,
+              "class_name": "Tetragonula iridipennis",
+              "area_pct": 66.51
+            }
+          ]
+        },
+        {
+          "image": "real_test_0030.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 7,
+              "class_name": "Tetragonula iridipennis",
+              "area_pct": 8.37
+            }
+          ]
+        },
+        {
+          "image": "real_test_0031.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 8,
+              "iou": 0.917,
+              "conf": 0.696
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0032.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 8,
+              "class_name": "Vespa velutina",
+              "area_pct": 13.95
+            }
+          ]
+        },
+        {
+          "image": "real_test_0033.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 8,
+              "class_name": "Vespa velutina",
+              "area_pct": 90.25
+            }
+          ]
+        },
+        {
+          "image": "real_test_0034.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 8,
+              "class_name": "Vespa velutina",
+              "area_pct": 53.55
+            }
+          ]
+        },
+        {
+          "image": "real_test_0035.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 9,
+              "class_name": "Chrysoperla carnea",
+              "area_pct": 63.94
+            }
+          ]
+        },
+        {
+          "image": "real_test_0036.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 9,
+              "iou": 0.743,
+              "conf": 0.889
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0037.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 2,
+              "conf": 0.512
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 9,
+              "class_name": "Chrysoperla carnea",
+              "area_pct": 58.75
+            }
+          ]
+        },
+        {
+          "image": "real_test_0038.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 9,
+              "class_name": "Chrysoperla carnea",
+              "area_pct": 8.57
+            }
+          ]
+        },
+        {
+          "image": "real_test_0039.jpg",
+          "gt_count": 0,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": []
+        }
+      ]
+    },
+    "ExpB_YOLOv8n_v5_MultiScale": {
+      "overall": {
+        "precision": 61.17,
+        "recall": 49.17,
+        "f1": 50.83,
+        "total_tp": 19,
+        "total_fp": 18,
+        "total_fn": 20
+      },
+      "per_class": {
+        "Tuta absoluta": {
+          "precision": 50.0,
+          "recall": 75.0,
+          "f1": 60.0,
+          "tp": 3,
+          "fp": 3,
+          "fn": 1
+        },
+        "Spodoptera frugiperda": {
+          "precision": 100.0,
+          "recall": 25.0,
+          "f1": 40.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3
+        },
+        "Helicoverpa armigera": {
+          "precision": 60.0,
+          "recall": 75.0,
+          "f1": 66.67,
+          "tp": 3,
+          "fp": 2,
+          "fn": 1
+        },
+        "Bactrocera dorsalis": {
+          "precision": 60.0,
+          "recall": 75.0,
+          "f1": 66.67,
+          "tp": 3,
+          "fp": 2,
+          "fn": 1
+        },
+        "Nilaparvata lugens": {
+          "precision": 100.0,
+          "recall": 66.67,
+          "f1": 80.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        },
+        "Schistocerca gregaria": {
+          "precision": 50.0,
+          "recall": 50.0,
+          "f1": 50.0,
+          "tp": 2,
+          "fp": 2,
+          "fn": 2
+        },
+        "Apis cerana": {
+          "precision": 16.67,
+          "recall": 25.0,
+          "f1": 20.0,
+          "tp": 1,
+          "fp": 5,
+          "fn": 3
+        },
+        "Tetragonula iridipennis": {
+          "precision": 50.0,
+          "recall": 25.0,
+          "f1": 33.33,
+          "tp": 1,
+          "fp": 1,
+          "fn": 3
+        },
+        "Vespa velutina": {
+          "precision": 25.0,
+          "recall": 25.0,
+          "f1": 25.0,
+          "tp": 1,
+          "fp": 3,
+          "fn": 3
+        },
+        "Chrysoperla carnea": {
+          "precision": 100.0,
+          "recall": 50.0,
+          "f1": 66.67,
+          "tp": 2,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "scale_buckets": {
+        "<3%": {
+          "gt": 0,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "3-5%": {
+          "gt": 0,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "5-10%": {
+          "gt": 2,
+          "detected": 1,
+          "recall": 50.0
+        },
+        "10-20%": {
+          "gt": 7,
+          "detected": 3,
+          "recall": 42.86
+        },
+        ">20%": {
+          "gt": 30,
+          "detected": 15,
+          "recall": 50.0
+        }
+      },
+      "detailed": [
+        {
+          "image": "real_test_0000.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 0,
+              "class_name": "Tuta absoluta",
+              "area_pct": 24.03
+            }
+          ]
+        },
+        {
+          "image": "real_test_0001.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 0,
+              "iou": 0.682,
+              "conf": 0.839
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 0,
+              "conf": 0.297
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0002.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 0,
+              "iou": 0.803,
+              "conf": 0.833
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0003.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 0,
+              "iou": 0.581,
+              "conf": 0.992
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0004.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 1,
+              "class_name": "Spodoptera frugiperda",
+              "area_pct": 46.2
+            }
+          ]
+        },
+        {
+          "image": "real_test_0005.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 1,
+              "iou": 0.853,
+              "conf": 0.952
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0006.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 0,
+              "conf": 0.653
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 1,
+              "class_name": "Spodoptera frugiperda",
+              "area_pct": 36.19
+            }
+          ]
+        },
+        {
+          "image": "real_test_0007.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 0,
+              "conf": 0.511
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 1,
+              "class_name": "Spodoptera frugiperda",
+              "area_pct": 40.35
+            }
+          ]
+        },
+        {
+          "image": "real_test_0008.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 2,
+              "iou": 0.765,
+              "conf": 0.782
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0009.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 2,
+              "conf": 0.503
+            },
+            {
+              "pred_idx": 1,
+              "cls": 2,
+              "conf": 0.29
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 2,
+              "class_name": "Helicoverpa armigera",
+              "area_pct": 16.69
+            }
+          ]
+        },
+        {
+          "image": "real_test_0010.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 2,
+              "iou": 0.774,
+              "conf": 0.868
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0011.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 2,
+              "iou": 0.861,
+              "conf": 0.932
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0012.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 3,
+              "conf": 0.683
+            },
+            {
+              "pred_idx": 1,
+              "cls": 3,
+              "conf": 0.36
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 3,
+              "class_name": "Bactrocera dorsalis",
+              "area_pct": 90.25
+            }
+          ]
+        },
+        {
+          "image": "real_test_0013.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 3,
+              "iou": 0.62,
+              "conf": 0.945
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0014.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 3,
+              "iou": 0.786,
+              "conf": 0.83
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0015.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 3,
+              "iou": 0.724,
+              "conf": 0.509
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0016.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 4,
+              "iou": 0.923,
+              "conf": 0.324
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0017.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 4,
+              "iou": 0.845,
+              "conf": 0.612
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0018.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 4,
+              "class_name": "Nilaparvata lugens",
+              "area_pct": 18.52
+            }
+          ]
+        },
+        {
+          "image": "real_test_0019.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 5,
+              "iou": 0.678,
+              "conf": 0.258
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0020.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 5,
+              "conf": 0.484
+            },
+            {
+              "pred_idx": 1,
+              "cls": 8,
+              "conf": 0.314
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 5,
+              "class_name": "Schistocerca gregaria",
+              "area_pct": 81.23
+            }
+          ]
+        },
+        {
+          "image": "real_test_0021.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 5,
+              "conf": 0.508
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 5,
+              "class_name": "Schistocerca gregaria",
+              "area_pct": 47.82
+            }
+          ]
+        },
+        {
+          "image": "real_test_0022.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 5,
+              "iou": 0.53,
+              "conf": 0.452
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0023.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 1,
+              "cls": 6,
+              "iou": 0.663,
+              "conf": 0.773
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 6,
+              "conf": 0.863
+            },
+            {
+              "pred_idx": 2,
+              "cls": 6,
+              "conf": 0.568
+            },
+            {
+              "pred_idx": 3,
+              "cls": 6,
+              "conf": 0.298
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0024.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 6,
+              "conf": 0.332
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 6,
+              "class_name": "Apis cerana",
+              "area_pct": 15.91
+            }
+          ]
+        },
+        {
+          "image": "real_test_0025.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 6,
+              "class_name": "Apis cerana",
+              "area_pct": 63.57
+            }
+          ]
+        },
+        {
+          "image": "real_test_0026.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 6,
+              "class_name": "Apis cerana",
+              "area_pct": 31.03
+            }
+          ]
+        },
+        {
+          "image": "real_test_0027.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 7,
+              "iou": 0.523,
+              "conf": 0.29
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0028.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 7,
+              "conf": 0.636
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 7,
+              "class_name": "Tetragonula iridipennis",
+              "area_pct": 50.59
+            }
+          ]
+        },
+        {
+          "image": "real_test_0029.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.518
+            },
+            {
+              "pred_idx": 1,
+              "cls": 6,
+              "conf": 0.297
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 7,
+              "class_name": "Tetragonula iridipennis",
+              "area_pct": 66.51
+            }
+          ]
+        },
+        {
+          "image": "real_test_0030.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 7,
+              "class_name": "Tetragonula iridipennis",
+              "area_pct": 8.37
+            }
+          ]
+        },
+        {
+          "image": "real_test_0031.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 8,
+              "iou": 0.863,
+              "conf": 0.746
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0032.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.527
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 8,
+              "class_name": "Vespa velutina",
+              "area_pct": 13.95
+            }
+          ]
+        },
+        {
+          "image": "real_test_0033.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 8,
+              "class_name": "Vespa velutina",
+              "area_pct": 90.25
+            }
+          ]
+        },
+        {
+          "image": "real_test_0034.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 8,
+              "class_name": "Vespa velutina",
+              "area_pct": 53.55
+            }
+          ]
+        },
+        {
+          "image": "real_test_0035.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 9,
+              "class_name": "Chrysoperla carnea",
+              "area_pct": 63.94
+            }
+          ]
+        },
+        {
+          "image": "real_test_0036.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 9,
+              "iou": 0.616,
+              "conf": 0.593
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0037.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 9,
+              "class_name": "Chrysoperla carnea",
+              "area_pct": 58.75
+            }
+          ]
+        },
+        {
+          "image": "real_test_0038.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 9,
+              "iou": 0.503,
+              "conf": 0.961
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0039.jpg",
+          "gt_count": 0,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": []
+        }
+      ]
+    },
+    "ExpC_YOLOv8n_v3_Tiled": {
+      "overall": {
+        "precision": 27.4,
+        "recall": 56.67,
+        "f1": 35.78,
+        "total_tp": 22,
+        "total_fp": 66,
+        "total_fn": 17
+      },
+      "per_class": {
+        "Tuta absoluta": {
+          "precision": 30.0,
+          "recall": 75.0,
+          "f1": 42.86,
+          "tp": 3,
+          "fp": 7,
+          "fn": 1
+        },
+        "Spodoptera frugiperda": {
+          "precision": 33.33,
+          "recall": 50.0,
+          "f1": 40.0,
+          "tp": 2,
+          "fp": 4,
+          "fn": 2
+        },
+        "Helicoverpa armigera": {
+          "precision": 57.14,
+          "recall": 100.0,
+          "f1": 72.73,
+          "tp": 4,
+          "fp": 3,
+          "fn": 0
+        },
+        "Bactrocera dorsalis": {
+          "precision": 30.0,
+          "recall": 75.0,
+          "f1": 42.86,
+          "tp": 3,
+          "fp": 7,
+          "fn": 1
+        },
+        "Nilaparvata lugens": {
+          "precision": 11.76,
+          "recall": 66.67,
+          "f1": 20.0,
+          "tp": 2,
+          "fp": 15,
+          "fn": 1
+        },
+        "Schistocerca gregaria": {
+          "precision": 30.0,
+          "recall": 75.0,
+          "f1": 42.86,
+          "tp": 3,
+          "fp": 7,
+          "fn": 1
+        },
+        "Apis cerana": {
+          "precision": 25.0,
+          "recall": 25.0,
+          "f1": 25.0,
+          "tp": 1,
+          "fp": 3,
+          "fn": 3
+        },
+        "Tetragonula iridipennis": {
+          "precision": 14.29,
+          "recall": 25.0,
+          "f1": 18.18,
+          "tp": 1,
+          "fp": 6,
+          "fn": 3
+        },
+        "Vespa velutina": {
+          "precision": 9.09,
+          "recall": 25.0,
+          "f1": 13.33,
+          "tp": 1,
+          "fp": 10,
+          "fn": 3
+        },
+        "Chrysoperla carnea": {
+          "precision": 33.33,
+          "recall": 50.0,
+          "f1": 40.0,
+          "tp": 2,
+          "fp": 4,
+          "fn": 2
+        }
+      },
+      "scale_buckets": {
+        "<3%": {
+          "gt": 0,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "3-5%": {
+          "gt": 0,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "5-10%": {
+          "gt": 2,
+          "detected": 1,
+          "recall": 50.0
+        },
+        "10-20%": {
+          "gt": 7,
+          "detected": 4,
+          "recall": 57.14
+        },
+        ">20%": {
+          "gt": 30,
+          "detected": 17,
+          "recall": 56.67
+        }
+      },
+      "detailed": [
+        {
+          "image": "real_test_0000.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 7,
+              "conf": 0.359
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 0,
+              "class_name": "Tuta absoluta",
+              "area_pct": 24.03
+            }
+          ]
+        },
+        {
+          "image": "real_test_0001.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 0,
+              "iou": 0.697,
+              "conf": 0.984
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0002.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 1,
+              "cls": 0,
+              "iou": 0.802,
+              "conf": 0.733
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 1,
+              "conf": 0.804
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0003.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 0,
+              "iou": 0.913,
+              "conf": 0.96
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0004.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 0,
+              "conf": 0.268
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 1,
+              "class_name": "Spodoptera frugiperda",
+              "area_pct": 46.2
+            }
+          ]
+        },
+        {
+          "image": "real_test_0005.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 1,
+              "iou": 0.851,
+              "conf": 0.93
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0006.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 1,
+              "cls": 1,
+              "iou": 0.799,
+              "conf": 0.289
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 0,
+              "conf": 0.865
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0007.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 1,
+              "class_name": "Spodoptera frugiperda",
+              "area_pct": 40.35
+            }
+          ]
+        },
+        {
+          "image": "real_test_0008.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 2,
+              "iou": 0.873,
+              "conf": 0.795
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 6,
+              "conf": 0.641
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0009.jpg",
+          "gt_count": 1,
+          "pred_count": 3,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 2,
+              "cls": 2,
+              "iou": 0.88,
+              "conf": 0.307
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 2,
+              "conf": 0.633
+            },
+            {
+              "pred_idx": 1,
+              "cls": 2,
+              "conf": 0.422
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0010.jpg",
+          "gt_count": 1,
+          "pred_count": 3,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 1,
+              "cls": 2,
+              "iou": 0.796,
+              "conf": 0.675
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 4,
+              "conf": 0.714
+            },
+            {
+              "pred_idx": 2,
+              "cls": 0,
+              "conf": 0.665
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0011.jpg",
+          "gt_count": 1,
+          "pred_count": 3,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 2,
+              "iou": 0.903,
+              "conf": 0.949
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 7,
+              "conf": 0.286
+            },
+            {
+              "pred_idx": 2,
+              "cls": 7,
+              "conf": 0.278
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0012.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 3,
+              "conf": 0.648
+            },
+            {
+              "pred_idx": 1,
+              "cls": 3,
+              "conf": 0.25
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 3,
+              "class_name": "Bactrocera dorsalis",
+              "area_pct": 90.25
+            }
+          ]
+        },
+        {
+          "image": "real_test_0013.jpg",
+          "gt_count": 1,
+          "pred_count": 3,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 3,
+              "iou": 0.698,
+              "conf": 0.897
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 4,
+              "conf": 0.68
+            },
+            {
+              "pred_idx": 2,
+              "cls": 3,
+              "conf": 0.468
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0014.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 3,
+              "iou": 0.74,
+              "conf": 0.968
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0015.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 3,
+              "iou": 0.753,
+              "conf": 0.865
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0016.jpg",
+          "gt_count": 1,
+          "pred_count": 12,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 11,
+              "cls": 4,
+              "iou": 0.891,
+              "conf": 0.29
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 1,
+              "conf": 0.984
+            },
+            {
+              "pred_idx": 1,
+              "cls": 0,
+              "conf": 0.81
+            },
+            {
+              "pred_idx": 2,
+              "cls": 4,
+              "conf": 0.705
+            },
+            {
+              "pred_idx": 3,
+              "cls": 4,
+              "conf": 0.634
+            },
+            {
+              "pred_idx": 4,
+              "cls": 5,
+              "conf": 0.584
+            },
+            {
+              "pred_idx": 5,
+              "cls": 9,
+              "conf": 0.557
+            },
+            {
+              "pred_idx": 6,
+              "cls": 1,
+              "conf": 0.464
+            },
+            {
+              "pred_idx": 7,
+              "cls": 5,
+              "conf": 0.458
+            },
+            {
+              "pred_idx": 8,
+              "cls": 4,
+              "conf": 0.358
+            },
+            {
+              "pred_idx": 9,
+              "cls": 1,
+              "conf": 0.346
+            },
+            {
+              "pred_idx": 10,
+              "cls": 0,
+              "conf": 0.321
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0017.jpg",
+          "gt_count": 1,
+          "pred_count": 7,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 1,
+              "cls": 4,
+              "iou": 0.755,
+              "conf": 0.822
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 4,
+              "conf": 0.968
+            },
+            {
+              "pred_idx": 2,
+              "cls": 4,
+              "conf": 0.62
+            },
+            {
+              "pred_idx": 3,
+              "cls": 4,
+              "conf": 0.42
+            },
+            {
+              "pred_idx": 4,
+              "cls": 0,
+              "conf": 0.412
+            },
+            {
+              "pred_idx": 5,
+              "cls": 9,
+              "conf": 0.404
+            },
+            {
+              "pred_idx": 6,
+              "cls": 9,
+              "conf": 0.312
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0018.jpg",
+          "gt_count": 1,
+          "pred_count": 9,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 5,
+              "conf": 0.749
+            },
+            {
+              "pred_idx": 1,
+              "cls": 4,
+              "conf": 0.656
+            },
+            {
+              "pred_idx": 2,
+              "cls": 4,
+              "conf": 0.547
+            },
+            {
+              "pred_idx": 3,
+              "cls": 8,
+              "conf": 0.524
+            },
+            {
+              "pred_idx": 4,
+              "cls": 8,
+              "conf": 0.472
+            },
+            {
+              "pred_idx": 5,
+              "cls": 0,
+              "conf": 0.415
+            },
+            {
+              "pred_idx": 6,
+              "cls": 4,
+              "conf": 0.376
+            },
+            {
+              "pred_idx": 7,
+              "cls": 4,
+              "conf": 0.341
+            },
+            {
+              "pred_idx": 8,
+              "cls": 5,
+              "conf": 0.308
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 4,
+              "class_name": "Nilaparvata lugens",
+              "area_pct": 18.52
+            }
+          ]
+        },
+        {
+          "image": "real_test_0019.jpg",
+          "gt_count": 1,
+          "pred_count": 3,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 1,
+              "cls": 5,
+              "iou": 0.819,
+              "conf": 0.436
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.468
+            },
+            {
+              "pred_idx": 2,
+              "cls": 3,
+              "conf": 0.356
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0020.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.668
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 5,
+              "class_name": "Schistocerca gregaria",
+              "area_pct": 81.23
+            }
+          ]
+        },
+        {
+          "image": "real_test_0021.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 2,
+              "cls": 5,
+              "iou": 0.505,
+              "conf": 0.628
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 5,
+              "conf": 0.94
+            },
+            {
+              "pred_idx": 1,
+              "cls": 5,
+              "conf": 0.857
+            },
+            {
+              "pred_idx": 3,
+              "cls": 8,
+              "conf": 0.46
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0022.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 5,
+              "iou": 0.526,
+              "conf": 0.531
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 7,
+              "conf": 0.51
+            },
+            {
+              "pred_idx": 2,
+              "cls": 7,
+              "conf": 0.323
+            },
+            {
+              "pred_idx": 3,
+              "cls": 4,
+              "conf": 0.279
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0023.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 6,
+              "iou": 0.579,
+              "conf": 0.858
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0024.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 6,
+              "conf": 0.699
+            },
+            {
+              "pred_idx": 1,
+              "cls": 3,
+              "conf": 0.288
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 6,
+              "class_name": "Apis cerana",
+              "area_pct": 15.91
+            }
+          ]
+        },
+        {
+          "image": "real_test_0025.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 9,
+              "conf": 0.892
+            },
+            {
+              "pred_idx": 1,
+              "cls": 3,
+              "conf": 0.463
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 6,
+              "class_name": "Apis cerana",
+              "area_pct": 63.57
+            }
+          ]
+        },
+        {
+          "image": "real_test_0026.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.505
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 6,
+              "class_name": "Apis cerana",
+              "area_pct": 31.03
+            }
+          ]
+        },
+        {
+          "image": "real_test_0027.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 7,
+              "iou": 0.683,
+              "conf": 0.596
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0028.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.458
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 7,
+              "class_name": "Tetragonula iridipennis",
+              "area_pct": 50.59
+            }
+          ]
+        },
+        {
+          "image": "real_test_0029.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 6,
+              "conf": 0.715
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 7,
+              "class_name": "Tetragonula iridipennis",
+              "area_pct": 66.51
+            }
+          ]
+        },
+        {
+          "image": "real_test_0030.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.36
+            },
+            {
+              "pred_idx": 1,
+              "cls": 3,
+              "conf": 0.315
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 7,
+              "class_name": "Tetragonula iridipennis",
+              "area_pct": 8.37
+            }
+          ]
+        },
+        {
+          "image": "real_test_0031.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 8,
+              "iou": 0.917,
+              "conf": 0.696
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 7,
+              "conf": 0.506
+            },
+            {
+              "pred_idx": 2,
+              "cls": 4,
+              "conf": 0.49
+            },
+            {
+              "pred_idx": 3,
+              "cls": 4,
+              "conf": 0.275
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0032.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.51
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 8,
+              "class_name": "Vespa velutina",
+              "area_pct": 13.95
+            }
+          ]
+        },
+        {
+          "image": "real_test_0033.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 8,
+              "class_name": "Vespa velutina",
+              "area_pct": 90.25
+            }
+          ]
+        },
+        {
+          "image": "real_test_0034.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.424
+            },
+            {
+              "pred_idx": 1,
+              "cls": 5,
+              "conf": 0.368
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 8,
+              "class_name": "Vespa velutina",
+              "area_pct": 53.55
+            }
+          ]
+        },
+        {
+          "image": "real_test_0035.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 9,
+              "class_name": "Chrysoperla carnea",
+              "area_pct": 63.94
+            }
+          ]
+        },
+        {
+          "image": "real_test_0036.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 9,
+              "iou": 0.743,
+              "conf": 0.889
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0037.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 2,
+              "conf": 0.647
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 9,
+              "class_name": "Chrysoperla carnea",
+              "area_pct": 58.75
+            }
+          ]
+        },
+        {
+          "image": "real_test_0038.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 9,
+              "iou": 0.757,
+              "conf": 0.432
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0039.jpg",
+          "gt_count": 0,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": []
+        }
+      ]
+    },
+    "ExpD_YOLOv8n_v5_Tiled": {
+      "overall": {
+        "precision": 28.82,
+        "recall": 56.67,
+        "f1": 36.84,
+        "total_tp": 22,
+        "total_fp": 64,
+        "total_fn": 17
+      },
+      "per_class": {
+        "Tuta absoluta": {
+          "precision": 50.0,
+          "recall": 75.0,
+          "f1": 60.0,
+          "tp": 3,
+          "fp": 3,
+          "fn": 1
+        },
+        "Spodoptera frugiperda": {
+          "precision": 40.0,
+          "recall": 50.0,
+          "f1": 44.44,
+          "tp": 2,
+          "fp": 3,
+          "fn": 2
+        },
+        "Helicoverpa armigera": {
+          "precision": 44.44,
+          "recall": 100.0,
+          "f1": 61.54,
+          "tp": 4,
+          "fp": 5,
+          "fn": 0
+        },
+        "Bactrocera dorsalis": {
+          "precision": 33.33,
+          "recall": 75.0,
+          "f1": 46.15,
+          "tp": 3,
+          "fp": 6,
+          "fn": 1
+        },
+        "Nilaparvata lugens": {
+          "precision": 20.0,
+          "recall": 66.67,
+          "f1": 30.77,
+          "tp": 2,
+          "fp": 8,
+          "fn": 1
+        },
+        "Schistocerca gregaria": {
+          "precision": 18.75,
+          "recall": 75.0,
+          "f1": 30.0,
+          "tp": 3,
+          "fp": 13,
+          "fn": 1
+        },
+        "Apis cerana": {
+          "precision": 25.0,
+          "recall": 25.0,
+          "f1": 25.0,
+          "tp": 1,
+          "fp": 3,
+          "fn": 3
+        },
+        "Tetragonula iridipennis": {
+          "precision": 16.67,
+          "recall": 25.0,
+          "f1": 20.0,
+          "tp": 1,
+          "fp": 5,
+          "fn": 3
+        },
+        "Vespa velutina": {
+          "precision": 6.67,
+          "recall": 25.0,
+          "f1": 10.53,
+          "tp": 1,
+          "fp": 14,
+          "fn": 3
+        },
+        "Chrysoperla carnea": {
+          "precision": 33.33,
+          "recall": 50.0,
+          "f1": 40.0,
+          "tp": 2,
+          "fp": 4,
+          "fn": 2
+        }
+      },
+      "scale_buckets": {
+        "<3%": {
+          "gt": 0,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "3-5%": {
+          "gt": 0,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "5-10%": {
+          "gt": 2,
+          "detected": 1,
+          "recall": 50.0
+        },
+        "10-20%": {
+          "gt": 7,
+          "detected": 4,
+          "recall": 57.14
+        },
+        ">20%": {
+          "gt": 30,
+          "detected": 17,
+          "recall": 56.67
+        }
+      },
+      "detailed": [
+        {
+          "image": "real_test_0000.jpg",
+          "gt_count": 1,
+          "pred_count": 3,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 3,
+              "conf": 0.444
+            },
+            {
+              "pred_idx": 1,
+              "cls": 8,
+              "conf": 0.362
+            },
+            {
+              "pred_idx": 2,
+              "cls": 5,
+              "conf": 0.25
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 0,
+              "class_name": "Tuta absoluta",
+              "area_pct": 24.03
+            }
+          ]
+        },
+        {
+          "image": "real_test_0001.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 0,
+              "iou": 0.551,
+              "conf": 0.989
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0002.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 0,
+              "iou": 0.817,
+              "conf": 0.943
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 1,
+              "conf": 0.288
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0003.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 0,
+              "iou": 0.538,
+              "conf": 0.996
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0004.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 1,
+              "class_name": "Spodoptera frugiperda",
+              "area_pct": 46.2
+            }
+          ]
+        },
+        {
+          "image": "real_test_0005.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 1,
+              "iou": 0.853,
+              "conf": 0.952
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0006.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 1,
+              "cls": 1,
+              "iou": 0.646,
+              "conf": 0.32
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 0,
+              "conf": 0.961
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0007.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 0,
+              "conf": 0.511
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 1,
+              "class_name": "Spodoptera frugiperda",
+              "area_pct": 40.35
+            }
+          ]
+        },
+        {
+          "image": "real_test_0008.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 2,
+              "iou": 0.83,
+              "conf": 0.944
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 6,
+              "conf": 0.684
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0009.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 3,
+              "cls": 2,
+              "iou": 0.651,
+              "conf": 0.431
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 2,
+              "conf": 0.723
+            },
+            {
+              "pred_idx": 1,
+              "cls": 2,
+              "conf": 0.528
+            },
+            {
+              "pred_idx": 2,
+              "cls": 1,
+              "conf": 0.481
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0010.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 2,
+              "iou": 0.774,
+              "conf": 0.868
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0011.jpg",
+          "gt_count": 1,
+          "pred_count": 5,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 2,
+              "iou": 0.861,
+              "conf": 0.932
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 2,
+              "conf": 0.766
+            },
+            {
+              "pred_idx": 2,
+              "cls": 5,
+              "conf": 0.599
+            },
+            {
+              "pred_idx": 3,
+              "cls": 7,
+              "conf": 0.584
+            },
+            {
+              "pred_idx": 4,
+              "cls": 7,
+              "conf": 0.275
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0012.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 3,
+              "conf": 0.715
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 3,
+              "class_name": "Bactrocera dorsalis",
+              "area_pct": 90.25
+            }
+          ]
+        },
+        {
+          "image": "real_test_0013.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 3,
+              "iou": 0.632,
+              "conf": 0.949
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0014.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 3,
+              "iou": 0.685,
+              "conf": 0.98
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0015.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 3,
+              "iou": 0.643,
+              "conf": 0.811
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0016.jpg",
+          "gt_count": 1,
+          "pred_count": 12,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 10,
+              "cls": 4,
+              "iou": 0.923,
+              "conf": 0.324
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 1,
+              "conf": 0.886
+            },
+            {
+              "pred_idx": 1,
+              "cls": 5,
+              "conf": 0.782
+            },
+            {
+              "pred_idx": 2,
+              "cls": 4,
+              "conf": 0.652
+            },
+            {
+              "pred_idx": 3,
+              "cls": 4,
+              "conf": 0.6
+            },
+            {
+              "pred_idx": 4,
+              "cls": 4,
+              "conf": 0.429
+            },
+            {
+              "pred_idx": 5,
+              "cls": 4,
+              "conf": 0.415
+            },
+            {
+              "pred_idx": 6,
+              "cls": 8,
+              "conf": 0.402
+            },
+            {
+              "pred_idx": 7,
+              "cls": 2,
+              "conf": 0.375
+            },
+            {
+              "pred_idx": 8,
+              "cls": 2,
+              "conf": 0.333
+            },
+            {
+              "pred_idx": 9,
+              "cls": 5,
+              "conf": 0.324
+            },
+            {
+              "pred_idx": 11,
+              "cls": 8,
+              "conf": 0.257
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0017.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 2,
+              "cls": 4,
+              "iou": 0.845,
+              "conf": 0.612
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 4,
+              "conf": 0.951
+            },
+            {
+              "pred_idx": 1,
+              "cls": 9,
+              "conf": 0.809
+            },
+            {
+              "pred_idx": 3,
+              "cls": 9,
+              "conf": 0.371
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0018.jpg",
+          "gt_count": 1,
+          "pred_count": 6,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 5,
+              "conf": 0.757
+            },
+            {
+              "pred_idx": 1,
+              "cls": 5,
+              "conf": 0.593
+            },
+            {
+              "pred_idx": 2,
+              "cls": 8,
+              "conf": 0.58
+            },
+            {
+              "pred_idx": 3,
+              "cls": 4,
+              "conf": 0.429
+            },
+            {
+              "pred_idx": 4,
+              "cls": 8,
+              "conf": 0.321
+            },
+            {
+              "pred_idx": 5,
+              "cls": 8,
+              "conf": 0.278
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 4,
+              "class_name": "Nilaparvata lugens",
+              "area_pct": 18.52
+            }
+          ]
+        },
+        {
+          "image": "real_test_0019.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 1,
+              "cls": 5,
+              "iou": 0.678,
+              "conf": 0.258
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 3,
+              "conf": 0.514
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0020.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.878
+            },
+            {
+              "pred_idx": 1,
+              "cls": 5,
+              "conf": 0.484
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 5,
+              "class_name": "Schistocerca gregaria",
+              "area_pct": 81.23
+            }
+          ]
+        },
+        {
+          "image": "real_test_0021.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 3,
+              "cls": 5,
+              "iou": 0.505,
+              "conf": 0.319
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 5,
+              "conf": 0.873
+            },
+            {
+              "pred_idx": 1,
+              "cls": 5,
+              "conf": 0.518
+            },
+            {
+              "pred_idx": 2,
+              "cls": 5,
+              "conf": 0.508
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0022.jpg",
+          "gt_count": 1,
+          "pred_count": 3,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 1,
+              "cls": 5,
+              "iou": 0.551,
+              "conf": 0.525
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 5,
+              "conf": 0.556
+            },
+            {
+              "pred_idx": 2,
+              "cls": 5,
+              "conf": 0.452
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0023.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 6,
+              "iou": 0.567,
+              "conf": 0.963
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0024.jpg",
+          "gt_count": 1,
+          "pred_count": 3,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 3,
+              "conf": 0.532
+            },
+            {
+              "pred_idx": 1,
+              "cls": 6,
+              "conf": 0.332
+            },
+            {
+              "pred_idx": 2,
+              "cls": 3,
+              "conf": 0.33
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 6,
+              "class_name": "Apis cerana",
+              "area_pct": 15.91
+            }
+          ]
+        },
+        {
+          "image": "real_test_0025.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 9,
+              "conf": 0.455
+            },
+            {
+              "pred_idx": 1,
+              "cls": 8,
+              "conf": 0.322
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 6,
+              "class_name": "Apis cerana",
+              "area_pct": 63.57
+            }
+          ]
+        },
+        {
+          "image": "real_test_0026.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 6,
+              "class_name": "Apis cerana",
+              "area_pct": 31.03
+            }
+          ]
+        },
+        {
+          "image": "real_test_0027.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 7,
+              "iou": 0.523,
+              "conf": 0.29
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 7,
+              "conf": 0.287
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0028.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.685
+            },
+            {
+              "pred_idx": 1,
+              "cls": 7,
+              "conf": 0.636
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 7,
+              "class_name": "Tetragonula iridipennis",
+              "area_pct": 50.59
+            }
+          ]
+        },
+        {
+          "image": "real_test_0029.jpg",
+          "gt_count": 1,
+          "pred_count": 3,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 6,
+              "conf": 0.715
+            },
+            {
+              "pred_idx": 1,
+              "cls": 3,
+              "conf": 0.629
+            },
+            {
+              "pred_idx": 2,
+              "cls": 8,
+              "conf": 0.518
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 7,
+              "class_name": "Tetragonula iridipennis",
+              "area_pct": 66.51
+            }
+          ]
+        },
+        {
+          "image": "real_test_0030.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 7,
+              "class_name": "Tetragonula iridipennis",
+              "area_pct": 8.37
+            }
+          ]
+        },
+        {
+          "image": "real_test_0031.jpg",
+          "gt_count": 1,
+          "pred_count": 6,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 8,
+              "iou": 0.863,
+              "conf": 0.746
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 4,
+              "conf": 0.623
+            },
+            {
+              "pred_idx": 2,
+              "cls": 8,
+              "conf": 0.596
+            },
+            {
+              "pred_idx": 3,
+              "cls": 8,
+              "conf": 0.516
+            },
+            {
+              "pred_idx": 4,
+              "cls": 4,
+              "conf": 0.35
+            },
+            {
+              "pred_idx": 5,
+              "cls": 0,
+              "conf": 0.321
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0032.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 8,
+              "conf": 0.527
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 8,
+              "class_name": "Vespa velutina",
+              "area_pct": 13.95
+            }
+          ]
+        },
+        {
+          "image": "real_test_0033.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 8,
+              "class_name": "Vespa velutina",
+              "area_pct": 90.25
+            }
+          ]
+        },
+        {
+          "image": "real_test_0034.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 5,
+              "conf": 0.351
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 8,
+              "class_name": "Vespa velutina",
+              "area_pct": 53.55
+            }
+          ]
+        },
+        {
+          "image": "real_test_0035.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 9,
+              "class_name": "Chrysoperla carnea",
+              "area_pct": 63.94
+            }
+          ]
+        },
+        {
+          "image": "real_test_0036.jpg",
+          "gt_count": 1,
+          "pred_count": 3,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 9,
+              "iou": 0.616,
+              "conf": 0.593
+            }
+          ],
+          "fps": [
+            {
+              "pred_idx": 1,
+              "cls": 8,
+              "conf": 0.276
+            },
+            {
+              "pred_idx": 2,
+              "cls": 9,
+              "conf": 0.263
+            }
+          ],
+          "fns": []
+        },
+        {
+          "image": "real_test_0037.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [],
+          "fps": [
+            {
+              "pred_idx": 0,
+              "cls": 7,
+              "conf": 0.601
+            }
+          ],
+          "fns": [
+            {
+              "gt_idx": 0,
+              "cls": 9,
+              "class_name": "Chrysoperla carnea",
+              "area_pct": 58.75
+            }
+          ]
+        },
+        {
+          "image": "real_test_0038.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "matches": [
+            {
+              "gt_idx": 0,
+              "pred_idx": 0,
+              "cls": 9,
+              "iou": 0.6,
+              "conf": 0.972
+            }
+          ],
+          "fps": [],
+          "fns": []
+        },
+        {
+          "image": "real_test_0039.jpg",
+          "gt_count": 0,
+          "pred_count": 0,
+          "matches": [],
+          "fps": [],
+          "fns": []
+        }
+      ]
+    }
+  },
+  "scale_analysis": {
+    "ExpA": {
+      "<3%": {
+        "gt": 0,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "3-5%": {
+        "gt": 0,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "5-10%": {
+        "gt": 2,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "10-20%": {
+        "gt": 7,
+        "detected": 2,
+        "recall": 28.57
+      },
+      ">20%": {
+        "gt": 30,
+        "detected": 16,
+        "recall": 53.33
+      }
+    },
+    "ExpB": {
+      "<3%": {
+        "gt": 0,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "3-5%": {
+        "gt": 0,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "5-10%": {
+        "gt": 2,
+        "detected": 1,
+        "recall": 50.0
+      },
+      "10-20%": {
+        "gt": 7,
+        "detected": 3,
+        "recall": 42.86
+      },
+      ">20%": {
+        "gt": 30,
+        "detected": 15,
+        "recall": 50.0
+      }
+    },
+    "ExpC": {
+      "<3%": {
+        "gt": 0,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "3-5%": {
+        "gt": 0,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "5-10%": {
+        "gt": 2,
+        "detected": 1,
+        "recall": 50.0
+      },
+      "10-20%": {
+        "gt": 7,
+        "detected": 4,
+        "recall": 57.14
+      },
+      ">20%": {
+        "gt": 30,
+        "detected": 17,
+        "recall": 56.67
+      }
+    },
+    "ExpD": {
+      "<3%": {
+        "gt": 0,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "3-5%": {
+        "gt": 0,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "5-10%": {
+        "gt": 2,
+        "detected": 1,
+        "recall": 50.0
+      },
+      "10-20%": {
+        "gt": 7,
+        "detected": 4,
+        "recall": 57.14
+      },
+      ">20%": {
+        "gt": 30,
+        "detected": 17,
+        "recall": 56.67
+      }
+    }
+  },
+  "camouflage_analysis": [
+    {
+      "image": "real_test_0019.jpg",
+      "background_type": "Sand/Soil",
+      "notes": "Cryptic desert locust nymph on sandy soil",
+      "v3_detected_conf25": true,
+      "v5_detected_conf25": true,
+      "tiled_detected_conf25": true,
+      "root_cause": "RESCUED_BY_SCALE_AND_DETAIL (Tiling/multi-scale captured body boundaries)"
+    },
+    {
+      "image": "real_test_0020.jpg",
+      "background_type": "Sand/Soil",
+      "notes": "Adult solitary locust camouflaged against light sand",
+      "v3_detected_conf25": false,
+      "v5_detected_conf25": true,
+      "tiled_detected_conf25": true,
+      "root_cause": "RESCUED_BY_SCALE_AND_DETAIL (Tiling/multi-scale captured body boundaries)"
+    },
+    {
+      "image": "real_test_0021.jpg",
+      "background_type": "Vegetation",
+      "notes": "Perched on green leaf / arid bush foliage",
+      "v3_detected_conf25": true,
+      "v5_detected_conf25": true,
+      "tiled_detected_conf25": true,
+      "root_cause": "RESCUED_BY_SCALE_AND_DETAIL (Tiling/multi-scale captured body boundaries)"
+    },
+    {
+      "image": "real_test_0022.jpg",
+      "background_type": "Low-Contrast Ground",
+      "notes": "Specimen on low-contrast dry dirt ground",
+      "v3_detected_conf25": false,
+      "v5_detected_conf25": true,
+      "tiled_detected_conf25": true,
+      "root_cause": "RESCUED_BY_SCALE_AND_DETAIL (Tiling/multi-scale captured body boundaries)"
+    }
+  ],
+  "harmful_species_scorecard": {
+    "Schistocerca gregaria": {
+      "ExpA_v3": {
+        "precision": 50.0,
+        "recall": 25.0,
+        "f1": 33.33,
+        "tp": 1,
+        "fp": 1,
+        "fn": 3
+      },
+      "ExpB_v5_multiscale": {
+        "precision": 50.0,
+        "recall": 50.0,
+        "f1": 50.0,
+        "tp": 2,
+        "fp": 2,
+        "fn": 2
+      },
+      "ExpC_v3_tiled": {
+        "precision": 30.0,
+        "recall": 75.0,
+        "f1": 42.86,
+        "tp": 3,
+        "fp": 7,
+        "fn": 1
+      },
+      "ExpD_v5_tiled": {
+        "precision": 18.75,
+        "recall": 75.0,
+        "f1": 30.0,
+        "tp": 3,
+        "fp": 13,
+        "fn": 1
+      }
+    },
+    "Vespa velutina": {
+      "ExpA_v3": {
+        "precision": 50.0,
+        "recall": 25.0,
+        "f1": 33.33,
+        "tp": 1,
+        "fp": 1,
+        "fn": 3
+      },
+      "ExpB_v5_multiscale": {
+        "precision": 25.0,
+        "recall": 25.0,
+        "f1": 25.0,
+        "tp": 1,
+        "fp": 3,
+        "fn": 3
+      },
+      "ExpC_v3_tiled": {
+        "precision": 9.09,
+        "recall": 25.0,
+        "f1": 13.33,
+        "tp": 1,
+        "fp": 10,
+        "fn": 3
+      },
+      "ExpD_v5_tiled": {
+        "precision": 6.67,
+        "recall": 25.0,
+        "f1": 10.53,
+        "tp": 1,
+        "fp": 14,
+        "fn": 3
+      }
+    },
+    "Spodoptera frugiperda": {
+      "ExpA_v3": {
+        "precision": 66.67,
+        "recall": 50.0,
+        "f1": 57.14,
+        "tp": 2,
+        "fp": 1,
+        "fn": 2
+      },
+      "ExpB_v5_multiscale": {
+        "precision": 100.0,
+        "recall": 25.0,
+        "f1": 40.0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 3
+      },
+      "ExpC_v3_tiled": {
+        "precision": 33.33,
+        "recall": 50.0,
+        "f1": 40.0,
+        "tp": 2,
+        "fp": 4,
+        "fn": 2
+      },
+      "ExpD_v5_tiled": {
+        "precision": 40.0,
+        "recall": 50.0,
+        "f1": 44.44,
+        "tp": 2,
+        "fp": 3,
+        "fn": 2
+      }
+    },
+    "Nilaparvata lugens": {
+      "ExpA_v3": {
+        "precision": 66.67,
+        "recall": 66.67,
+        "f1": 66.67,
+        "tp": 2,
+        "fp": 1,
+        "fn": 1
+      },
+      "ExpB_v5_multiscale": {
+        "precision": 100.0,
+        "recall": 66.67,
+        "f1": 80.0,
+        "tp": 2,
+        "fp": 0,
+        "fn": 1
+      },
+      "ExpC_v3_tiled": {
+        "precision": 11.76,
+        "recall": 66.67,
+        "f1": 20.0,
+        "tp": 2,
+        "fp": 15,
+        "fn": 1
+      },
+      "ExpD_v5_tiled": {
+        "precision": 20.0,
+        "recall": 66.67,
+        "f1": 30.77,
+        "tp": 2,
+        "fp": 8,
+        "fn": 1
+      }
+    },
+    "Tuta absoluta": {
+      "ExpA_v3": {
+        "precision": 60.0,
+        "recall": 75.0,
+        "f1": 66.67,
+        "tp": 3,
+        "fp": 2,
+        "fn": 1
+      },
+      "ExpB_v5_multiscale": {
+        "precision": 50.0,
+        "recall": 75.0,
+        "f1": 60.0,
+        "tp": 3,
+        "fp": 3,
+        "fn": 1
+      },
+      "ExpC_v3_tiled": {
+        "precision": 30.0,
+        "recall": 75.0,
+        "f1": 42.86,
+        "tp": 3,
+        "fp": 7,
+        "fn": 1
+      },
+      "ExpD_v5_tiled": {
+        "precision": 50.0,
+        "recall": 75.0,
+        "f1": 60.0,
+        "tp": 3,
+        "fp": 3,
+        "fn": 1
+      }
+    },
+    "Helicoverpa armigera": {
+      "ExpA_v3": {
+        "precision": 50.0,
+        "recall": 75.0,
+        "f1": 60.0,
+        "tp": 3,
+        "fp": 3,
+        "fn": 1
+      },
+      "ExpB_v5_multiscale": {
+        "precision": 60.0,
+        "recall": 75.0,
+        "f1": 66.67,
+        "tp": 3,
+        "fp": 2,
+        "fn": 1
+      },
+      "ExpC_v3_tiled": {
+        "precision": 57.14,
+        "recall": 100.0,
+        "f1": 72.73,
+        "tp": 4,
+        "fp": 3,
+        "fn": 0
+      },
+      "ExpD_v5_tiled": {
+        "precision": 44.44,
+        "recall": 100.0,
+        "f1": 61.54,
+        "tp": 4,
+        "fp": 5,
+        "fn": 0
+      }
+    }
+  },
+  "end_to_end_validation": [
+    {
+      "target": "Vespa velutina",
+      "image": "real_test_0032.jpg",
+      "detected": true,
+      "classified_taxon": "Vespa velutina",
+      "confidence": 0.719,
+      "ood_status": "ACCEPTED",
+      "risk_score": 38.5
+    },
+    {
+      "target": "Apis cerana",
+      "image": "real_test_0024.jpg",
+      "detected": true,
+      "classified_taxon": "Apis cerana",
+      "confidence": 0.99,
+      "ood_status": "ACCEPTED",
+      "risk_score": 21.5
+    },
+    {
+      "target": "Spodoptera frugiperda",
+      "image": "real_test_0004.jpg",
+      "detected": true,
+      "classified_taxon": "Spodoptera frugiperda",
+      "confidence": 0.652,
+      "ood_status": "ACCEPTED",
+      "risk_score": 42.8
+    },
+    {
+      "target": "Schistocerca gregaria",
+      "image": "real_test_0021.jpg",
+      "detected": true,
+      "classified_taxon": "Schistocerca gregaria",
+      "confidence": 0.966,
+      "ood_status": "ACCEPTED",
+      "risk_score": 43.5
+    },
+    {
+      "target": "Tuta absoluta",
+      "image": "real_test_0001.jpg",
+      "detected": true,
+      "classified_taxon": "Tuta absoluta",
+      "confidence": 0.957,
+      "ood_status": "ACCEPTED",
+      "risk_score": 42.0
+    },
+    {
+      "target": "Nilaparvata lugens",
+      "image": "real_test_0017.jpg",
+      "detected": true,
+      "classified_taxon": "Nilaparvata lugens",
+      "confidence": 0.75,
+      "ood_status": "ACCEPTED",
+      "risk_score": 41.0
+    },
+    {
+      "target": "Tetragonula iridipennis",
+      "image": "real_test_0036.jpg",
+      "detected": true,
+      "classified_taxon": "Chrysoperla carnea",
+      "confidence": 0.777,
+      "ood_status": "ACCEPTED",
+      "risk_score": 21.5
+    }
+  ],
+  "user_specimen_probe": {
+    "image": "hornet_user_specimen.png",
+    "detected_boxes": 4,
+    "classified_taxon": "Unknown / Other Insect",
+    "confidence": 0.419,
+    "ood_status": "REJECTED",
+    "risk_level": "MODERATE"
+  },
+  "edge_latency_profile": {
+    "target_platform": "Raspberry Pi 4 / Edge Node (ARM Cortex-A72 CPU)",
+    "edge_latency_budget_ms": 450.0,
+    "single_pass_yolo_ms": 40.17,
+    "tiled_inference_ms": 173.53,
+    "tiled_latency_slowdown_factor": 4.32,
+    "pipeline_end_to_end_ms": 215.74,
+    "tiled_within_budget": true,
+    "single_pass_within_budget": true
+  },
+  "selection_rule": {
+    "v3_harmful_recall": 52.78,
+    "v5_harmful_recall": 52.78,
+    "harmful_recall_gain": 0.0,
+    "macro_precision_v3": 57.83,
+    "macro_precision_v5": 61.17,
+    "meets_rule": false,
+    "verdict": "RETAIN_V3_PRODUCTION"
+  }
+}

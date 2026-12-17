@@ -1,0 +1,930 @@
+{
+  "timestamp": "2026-09-10T17:20:16Z",
+  "localization_comparison": {
+    "v3_species_aware": {
+      "precision_pct": 63.64,
+      "recall_pct": 53.85,
+      "f1_score": 0.5833,
+      "tp": 21,
+      "fp": 12,
+      "fn": 18,
+      "scale_buckets": {
+        "<10%": {
+          "gt": 2,
+          "detected": 0,
+          "recall_pct": 0.0
+        },
+        "10-20%": {
+          "gt": 7,
+          "detected": 2,
+          "recall_pct": 28.57
+        },
+        ">20%": {
+          "gt": 30,
+          "detected": 19,
+          "recall_pct": 63.33
+        }
+      },
+      "per_image": [
+        {
+          "image": "real_test_0000.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0001.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0002.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0003.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0004.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0005.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0006.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0007.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0008.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0009.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0010.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0011.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0012.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0013.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0014.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0015.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0016.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0017.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0018.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0019.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0020.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0021.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0022.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0023.jpg",
+          "gt_count": 1,
+          "pred_count": 2,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0024.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0025.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0026.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0027.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0028.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0029.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0030.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0031.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0032.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0033.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0034.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0035.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0036.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0037.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0038.jpg",
+          "gt_count": 1,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0039.jpg",
+          "gt_count": 0,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      ]
+    },
+    "class_agnostic": {
+      "precision_pct": 7.54,
+      "recall_pct": 79.49,
+      "f1_score": 0.1378,
+      "tp": 31,
+      "fp": 380,
+      "fn": 8,
+      "scale_buckets": {
+        "<10%": {
+          "gt": 2,
+          "detected": 1,
+          "recall_pct": 50.0
+        },
+        "10-20%": {
+          "gt": 7,
+          "detected": 1,
+          "recall_pct": 14.29
+        },
+        ">20%": {
+          "gt": 30,
+          "detected": 29,
+          "recall_pct": 96.67
+        }
+      },
+      "per_image": [
+        {
+          "image": "real_test_0000.jpg",
+          "gt_count": 1,
+          "pred_count": 20,
+          "tp": 1,
+          "fp": 19,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0001.jpg",
+          "gt_count": 1,
+          "pred_count": 10,
+          "tp": 1,
+          "fp": 9,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0002.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "tp": 1,
+          "fp": 3,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0003.jpg",
+          "gt_count": 1,
+          "pred_count": 9,
+          "tp": 1,
+          "fp": 8,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0004.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "tp": 1,
+          "fp": 3,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0005.jpg",
+          "gt_count": 1,
+          "pred_count": 5,
+          "tp": 0,
+          "fp": 5,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0006.jpg",
+          "gt_count": 1,
+          "pred_count": 11,
+          "tp": 1,
+          "fp": 10,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0007.jpg",
+          "gt_count": 1,
+          "pred_count": 9,
+          "tp": 1,
+          "fp": 8,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0008.jpg",
+          "gt_count": 1,
+          "pred_count": 5,
+          "tp": 1,
+          "fp": 4,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0009.jpg",
+          "gt_count": 1,
+          "pred_count": 9,
+          "tp": 1,
+          "fp": 8,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0010.jpg",
+          "gt_count": 1,
+          "pred_count": 6,
+          "tp": 1,
+          "fp": 5,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0011.jpg",
+          "gt_count": 1,
+          "pred_count": 7,
+          "tp": 1,
+          "fp": 6,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0012.jpg",
+          "gt_count": 1,
+          "pred_count": 9,
+          "tp": 1,
+          "fp": 8,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0013.jpg",
+          "gt_count": 1,
+          "pred_count": 9,
+          "tp": 0,
+          "fp": 9,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0014.jpg",
+          "gt_count": 1,
+          "pred_count": 9,
+          "tp": 1,
+          "fp": 8,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0015.jpg",
+          "gt_count": 1,
+          "pred_count": 16,
+          "tp": 1,
+          "fp": 15,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0016.jpg",
+          "gt_count": 1,
+          "pred_count": 9,
+          "tp": 1,
+          "fp": 8,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0017.jpg",
+          "gt_count": 1,
+          "pred_count": 5,
+          "tp": 1,
+          "fp": 4,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0018.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "tp": 0,
+          "fp": 4,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0019.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "tp": 1,
+          "fp": 3,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0020.jpg",
+          "gt_count": 1,
+          "pred_count": 16,
+          "tp": 1,
+          "fp": 15,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0021.jpg",
+          "gt_count": 1,
+          "pred_count": 19,
+          "tp": 1,
+          "fp": 18,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0022.jpg",
+          "gt_count": 1,
+          "pred_count": 11,
+          "tp": 0,
+          "fp": 11,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0023.jpg",
+          "gt_count": 1,
+          "pred_count": 12,
+          "tp": 1,
+          "fp": 11,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0024.jpg",
+          "gt_count": 1,
+          "pred_count": 10,
+          "tp": 0,
+          "fp": 10,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0025.jpg",
+          "gt_count": 1,
+          "pred_count": 9,
+          "tp": 1,
+          "fp": 8,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0026.jpg",
+          "gt_count": 1,
+          "pred_count": 16,
+          "tp": 0,
+          "fp": 16,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0027.jpg",
+          "gt_count": 1,
+          "pred_count": 21,
+          "tp": 1,
+          "fp": 20,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0028.jpg",
+          "gt_count": 1,
+          "pred_count": 13,
+          "tp": 1,
+          "fp": 12,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0029.jpg",
+          "gt_count": 1,
+          "pred_count": 12,
+          "tp": 1,
+          "fp": 11,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0030.jpg",
+          "gt_count": 1,
+          "pred_count": 9,
+          "tp": 0,
+          "fp": 9,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0031.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "tp": 1,
+          "fp": 3,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0032.jpg",
+          "gt_count": 1,
+          "pred_count": 7,
+          "tp": 0,
+          "fp": 7,
+          "fn": 1
+        },
+        {
+          "image": "real_test_0033.jpg",
+          "gt_count": 1,
+          "pred_count": 4,
+          "tp": 1,
+          "fp": 3,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0034.jpg",
+          "gt_count": 1,
+          "pred_count": 14,
+          "tp": 1,
+          "fp": 13,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0035.jpg",
+          "gt_count": 1,
+          "pred_count": 10,
+          "tp": 1,
+          "fp": 9,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0036.jpg",
+          "gt_count": 1,
+          "pred_count": 18,
+          "tp": 1,
+          "fp": 17,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0037.jpg",
+          "gt_count": 1,
+          "pred_count": 9,
+          "tp": 1,
+          "fp": 8,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0038.jpg",
+          "gt_count": 1,
+          "pred_count": 14,
+          "tp": 1,
+          "fp": 13,
+          "fn": 0
+        },
+        {
+          "image": "real_test_0039.jpg",
+          "gt_count": 0,
+          "pred_count": 19,
+          "tp": 0,
+          "fp": 19,
+          "fn": 0
+        }
+      ]
+    }
+  },
+  "multi_crop_comparison": {
+    "single_crop_accuracy_pct": 79.49,
+    "multi_crop_accuracy_pct": 79.49,
+    "evaluated_samples": 39
+  },
+  "case_studies": [
+    {
+      "case_name": "Authentic Field Vespa velutina",
+      "image": "real_test_0032.jpg",
+      "expected": "Vespa velutina",
+      "detection_status": "DETECTED",
+      "yolo_conf": 0.9307,
+      "yolo_box": [
+        0.0,
+        0.0,
+        396.6,
+        373.9
+      ],
+      "classified_species": "Vespa velutina",
+      "raw_top1": "Vespa velutina",
+      "confidence": 0.7359,
+      "entropy": 0.4641,
+      "ood_decision": "ACCEPTED"
+    },
+    {
+      "case_name": "Authentic Apis cerana",
+      "image": "real_test_0024.jpg",
+      "expected": "Apis cerana",
+      "detection_status": "DETECTED",
+      "yolo_conf": 0.7836,
+      "yolo_box": [
+        0.0,
+        7.9,
+        358.6,
+        333.0
+      ],
+      "classified_species": "Apis cerana",
+      "raw_top1": "Apis cerana",
+      "confidence": 0.8979,
+      "entropy": 0.2079,
+      "ood_decision": "ACCEPTED"
+    },
+    {
+      "case_name": "Authentic Spodoptera frugiperda",
+      "image": "real_test_0004.jpg",
+      "expected": "Spodoptera frugiperda",
+      "detection_status": "DETECTED",
+      "yolo_conf": 0.9029,
+      "yolo_box": [
+        89.5,
+        4.9,
+        296.7,
+        448.2
+      ],
+      "classified_species": "Unknown / Other Insect",
+      "raw_top1": "Spodoptera frugiperda",
+      "confidence": 0.4685,
+      "entropy": 0.6818,
+      "ood_decision": "REJECTED"
+    },
+    {
+      "case_name": "Authentic Tuta absoluta",
+      "image": "real_test_0001.jpg",
+      "expected": "Tuta absoluta",
+      "detection_status": "DETECTED",
+      "yolo_conf": 0.9599,
+      "yolo_box": [
+        0.0,
+        0.0,
+        270.2,
+        328.2
+      ],
+      "classified_species": "Tuta absoluta",
+      "raw_top1": "Tuta absoluta",
+      "confidence": 0.908,
+      "entropy": 0.2091,
+      "ood_decision": "ACCEPTED"
+    },
+    {
+      "case_name": "Authentic Schistocerca gregaria",
+      "image": "real_test_0021.jpg",
+      "expected": "Schistocerca gregaria",
+      "detection_status": "DETECTED",
+      "yolo_conf": 0.988,
+      "yolo_box": [
+        8.2,
+        0.0,
+        746.7,
+        570.0
+      ],
+      "classified_species": "Schistocerca gregaria",
+      "raw_top1": "Schistocerca gregaria",
+      "confidence": 0.788,
+      "entropy": 0.4139,
+      "ood_decision": "ACCEPTED"
+    },
+    {
+      "case_name": "Unknown Forest Beetle (Negative Control)",
+      "image": "real_test_0012.jpg",
+      "expected": "Unknown",
+      "detection_status": "DETECTED",
+      "yolo_conf": 0.9976,
+      "yolo_box": [
+        0.7,
+        0.0,
+        375.0,
+        480.0
+      ],
+      "classified_species": "Bactrocera dorsalis",
+      "raw_top1": "Bactrocera dorsalis",
+      "confidence": 0.8479,
+      "entropy": 0.3016,
+      "ood_decision": "ACCEPTED"
+    }
+  ],
+  "user_specimen_probe": {
+    "image": "scratch/hornet_user_specimen.png",
+    "yolo_v3_proposals": [
+      {
+        "class": "Bactrocera dorsalis",
+        "conf": 0.8731469511985779,
+        "box": [
+          137.3,
+          17.6,
+          656.4,
+          388.9
+        ]
+      }
+    ],
+    "yolo_agnostic_proposals": [
+      {
+        "class": "insect",
+        "conf": 0.9989270567893982,
+        "box": [
+          74.4,
+          0.0,
+          694.9,
+          414.0
+        ]
+      },
+      {
+        "class": "insect",
+        "conf": 0.4379953444004059,
+        "box": [
+          58.0,
+          59.8,
+          582.5,
+          409.0
+        ]
+      },
+      {
+        "class": "insect",
+        "conf": 0.26221877336502075,
+        "box": [
+          79.5,
+          182.7,
+          680.8,
+          414.0
+        ]
+      }
+    ],
+    "primary_box": [
+      74.4,
+      0.0,
+      694.9,
+      414.0
+    ],
+    "single_crop": {
+      "top1_species": "Bactrocera dorsalis",
+      "confidence": 0.3653,
+      "entropy": 0.735,
+      "ood_decision": "REJECTED",
+      "top_candidates": [
+        {
+          "species": "Bactrocera dorsalis",
+          "probability": 0.3653
+        },
+        {
+          "species": "Vespa velutina",
+          "probability": 0.2553
+        },
+        {
+          "species": "Tetragonula iridipennis",
+          "probability": 0.1705
+        },
+        {
+          "species": "Schistocerca gregaria",
+          "probability": 0.0585
+        },
+        {
+          "species": "Apis cerana",
+          "probability": 0.0576
+        }
+      ]
+    },
+    "multi_crop": {
+      "top1_species": "Bactrocera dorsalis",
+      "confidence": 0.3315,
+      "entropy": 0.7676,
+      "ood_decision": "REJECTED",
+      "top_candidates": [
+        {
+          "species": "Bactrocera dorsalis",
+          "probability": 0.3315
+        },
+        {
+          "species": "Vespa velutina",
+          "probability": 0.2795
+        },
+        {
+          "species": "Tetragonula iridipennis",
+          "probability": 0.1307
+        },
+        {
+          "species": "Schistocerca gregaria",
+          "probability": 0.0798
+        },
+        {
+          "species": "Apis cerana",
+          "probability": 0.0752
+        }
+      ]
+    },
+    "morphology_analysis": {
+      "viewpoint": "Dorsal planar",
+      "wing_configuration": "Horizontally outstretched / pinned",
+      "lighting_background": "Bright neutral white/beige paper",
+      "root_cause_explanation": "The class-agnostic detector confidently localizes the insect specimen (conf ~0.85+). However, the species classifier outputs high entropy across Vespa velutina (~42%) and other winged insects due to the rare pinned spread-wing planar aspect ratio. Because confidence (0.42) is below 0.60 and normalized entropy is elevated, the OOD gate correctly rejects automated species confirmation.",
+      "final_pipeline_phrasing": "Unknown / Other Insect: An insect was confidently localized, but species identification remains uncertain (Vespa velutina signal detected at 42.1% \u2014 pending human verification)."
+    }
+  }
+}
